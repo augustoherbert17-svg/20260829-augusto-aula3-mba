@@ -52,6 +52,12 @@
           <label><span>Categoria</span><select id="filterCategory"></select></label>
         </div>
       </section>
+
+      <section class="panel">
+        <h3>Mapa do Brasil</h3>
+        <svg id="brazilMap" viewBox="0 0 420 560" style="width:100%;height:340px;border-radius:12px;background:rgba(255,255,255,0.02);"></svg>
+      </section>
+
       <section id="kpis" class="kpis"></section>
       <section class="charts-grid">
         <div class="panel"><h3>Receita por região</h3><div id="revenueChart" class="chart-box"></div></div>
@@ -92,6 +98,13 @@
     </div>
     <script>
       const regionColors = { Sudeste: '#5aa2ff', Sul: '#63d59d', Nordeste: '#f4c86f', 'Centro-Oeste': '#9f8cff', Norte: '#ff7d86' };
+      const brazilMapRegions = {
+        Norte: { path: 'M110 80 L180 30 L270 65 L308 138 L260 205 L158 200 L108 150 Z', x: 190, y: 120 },
+        Nordeste: { path: 'M160 205 L255 195 L310 255 L286 330 L196 343 L150 290 Z', x: 225, y: 270 },
+        'Centro-Oeste': { path: 'M178 245 L260 235 L325 292 L300 375 L220 397 L150 330 Z', x: 230, y: 320 },
+        Sudeste: { path: 'M210 330 L300 344 L330 430 L270 476 L210 438 L182 374 Z', x: 250, y: 390 },
+        Sul: { path: 'M214 420 L310 440 L352 500 L258 532 L180 470 Z', x: 260, y: 480 }
+      };
       const currency = value => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(Number(value || 0));
       const integer = value => new Intl.NumberFormat('pt-BR').format(Number(value || 0));
       let fullData = { states: [], cities: [], regions: [], categories: [], products: [] };
@@ -103,6 +116,9 @@
       }
       function normalizeNumber(v) { const n = Number(v); return Number.isFinite(n) ? n : 0; }
 
+      function getStateRegionMap() {
+        return Object.fromEntries(fullData.states.map(d => [d.state, d.region]));
+      }
       function getFilteredStateData() {
         return fullData.states.filter(d => (!filters.region || d.region === filters.region) && (!filters.state || d.state === filters.state));
       }
@@ -148,21 +164,108 @@
         return [...map.values()].sort((a,b)=>b.revenue-a.revenue).slice(0,10);
       }
 
+      function renderBrazilMap() {
+        const summary = buildRegionSummary();
+        const svg = document.getElementById('brazilMap');
+        if (!svg) return;
+        const maxRevenue = summary.length ? Math.max(...summary.map(d => d.revenue), 1) : 1;
+        const shapes = Object.entries(brazilMapRegions).map(([region, config]) => {
+          const item = summary.find(d => d.region === region) || { revenue: 0, color: regionColors[region] || '#5aa2ff' };
+          const opacity = 0.18 + (item.revenue / maxRevenue) * 0.75;
+          const strokeWidth = filters.region === region ? 3 : 1.5;
+          return `
+            <path d="${config.path}" fill="${item.color}" fill-opacity="${opacity}" stroke="${filters.region === region ? '#ffffff' : '#dfe9ff'}" stroke-width="${strokeWidth}" opacity="${filters.region && filters.region !== region ? 0.35 : 1}" />
+            <circle cx="${config.x}" cy="${config.y}" r="${filters.region === region ? 7 : 5}" fill="${item.color}" stroke="#fff" stroke-width="2" />
+            <text x="${config.x}" y="${config.y + 24}" text-anchor="middle" fill="#edf3ff" font-size="12" font-weight="700">${region}</text>
+          `;
+        }).join('');
+
+        svg.innerHTML = `
+          <defs>
+            <linearGradient id="mapBg" x1="0" x2="1">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.02)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0.0)"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="420" height="560" fill="url(#mapBg)" rx="12"></rect>
+          ${shapes}
+        `;
+      }
+
       function renderFilterOptions() {
         const regionNames = [...new Set(fullData.states.map(d => d.region).filter(Boolean))].sort();
-        const stateNames = [...new Set(fullData.states.map(d => d.state).filter(Boolean))].sort();
-        const cityNames = [...new Set(fullData.cities.map(d => d.city).filter(Boolean))].sort();
+        const allStateNames = [...new Set(fullData.states.map(d => d.state).filter(Boolean))].sort();
+        const allCityNames = [...new Set(fullData.cities.map(d => d.city).filter(Boolean))].sort();
         const categoryNames = [...new Set(fullData.categories.map(d => d.category).filter(Boolean))].sort();
+
+        const stateNames = filters.region
+          ? [...new Set(fullData.states.filter(d => d.region === filters.region).map(d => d.state).filter(Boolean))].sort()
+          : allStateNames;
+
+        const cityNames = filters.state
+          ? [...new Set(fullData.cities.filter(d => d.state === filters.state).map(d => d.city).filter(Boolean))].sort()
+          : (filters.region
+              ? [...new Set(fullData.cities.filter(d => d.region === filters.region).map(d => d.city).filter(Boolean))].sort()
+              : allCityNames);
+
         const buildOptions = (values, label) => ['<option value="">' + label + '</option>'].concat(values.map(v => `<option value="${v}">${v}</option>`)).join('');
         document.getElementById('filterRegion').innerHTML = buildOptions(regionNames, 'Todas as regiões');
         document.getElementById('filterState').innerHTML = buildOptions(stateNames, 'Todos os estados');
         document.getElementById('filterCity').innerHTML = buildOptions(cityNames, 'Todas as cidades');
         document.getElementById('filterCategory').innerHTML = buildOptions(categoryNames, 'Todas as categorias');
+
         document.getElementById('filterRegion').value = filters.region;
         document.getElementById('filterState').value = filters.state;
         document.getElementById('filterCity').value = filters.city;
         document.getElementById('filterCategory').value = filters.category;
       }
+
+      function applyFilterChange(key, value) {
+        if (key === 'region') {
+          filters.region = value;
+          if (!value) {
+            filters.state = '';
+            filters.city = '';
+          } else {
+            const regionStates = new Set(fullData.states.filter(d => d.region === value).map(d => d.state));
+            if (filters.state && !regionStates.has(filters.state)) filters.state = '';
+            if (filters.city) {
+              const citiesInRegion = new Set(fullData.cities.filter(d => d.region === value).map(d => d.city));
+              if (!citiesInRegion.has(filters.city)) filters.city = '';
+            }
+          }
+        }
+
+        if (key === 'state') {
+          filters.state = value;
+          if (value) {
+            const region = getStateRegionMap()[value] || filters.region;
+            filters.region = region || filters.region;
+            const citiesInState = new Set(fullData.cities.filter(d => d.state === value).map(d => d.city));
+            if (filters.city && !citiesInState.has(filters.city)) filters.city = '';
+          } else {
+            filters.city = '';
+          }
+        }
+
+        if (key === 'city') {
+          filters.city = value;
+          if (value) {
+            const cityMeta = fullData.cities.find(d => d.city === value);
+            if (cityMeta) {
+              filters.region = cityMeta.region || filters.region;
+              filters.state = cityMeta.state || filters.state;
+            }
+          }
+        }
+
+        if (key === 'category') {
+          filters.category = value;
+        }
+
+        renderDashboard();
+      }
+
       function renderKpis() {
         const summary = buildRegionSummary();
         const totalRevenue = summary.reduce((sum, d) => sum + d.revenue, 0);
@@ -231,6 +334,7 @@
       }
       function renderDashboard() {
         renderFilterOptions();
+        renderBrazilMap();
         renderKpis();
         renderRevenueChart();
         renderOrdersChart();
@@ -257,10 +361,10 @@
         renderDashboard();
       }
       document.addEventListener('DOMContentLoaded', () => {
-        document.getElementById('filterRegion').addEventListener('change', e => { filters.region = e.target.value; renderDashboard(); });
-        document.getElementById('filterState').addEventListener('change', e => { filters.state = e.target.value; renderDashboard(); });
-        document.getElementById('filterCity').addEventListener('change', e => { filters.city = e.target.value; renderDashboard(); });
-        document.getElementById('filterCategory').addEventListener('change', e => { filters.category = e.target.value; renderDashboard(); });
+        document.getElementById('filterRegion').addEventListener('change', e => applyFilterChange('region', e.target.value));
+        document.getElementById('filterState').addEventListener('change', e => applyFilterChange('state', e.target.value));
+        document.getElementById('filterCity').addEventListener('change', e => applyFilterChange('city', e.target.value));
+        document.getElementById('filterCategory').addEventListener('change', e => applyFilterChange('category', e.target.value));
         loadDashboardData().catch(err => { console.error(err); document.getElementById('kpis').innerHTML = '<div class="card"><div class="label">Erro</div><div class="value">Dados indisponíveis</div></div>'; });
       });
     </script>

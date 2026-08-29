@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Olist</title>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <style>
+      :root {
+        --bg: #07111f; --bg-2: #0e1a2d; --panel: #0f1c2d; --line: rgba(255,255,255,0.08);
+        --text: #edf3ff; --muted: #9bb0d0; --blue: #5aa2ff; --cyan: #5fe3d7; --green: #63d59d;
+        --amber: #f4c86f; --purple: #9f8cff; --red: #ff7d86;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%); color: var(--text); font-family: Arial, sans-serif; }
+      .container { max-width: 1400px; margin: 0 auto; padding: 28px 20px 48px; }
+      header { display:flex; justify-content:space-between; align-items:end; gap:20px; flex-wrap:wrap; margin-bottom:24px; }
+      h1 { margin:0; font-size: clamp(2.2rem, 4vw, 4rem); letter-spacing:-0.06em; }
+      .subtitle { margin-top:8px; color: var(--muted); font-size:1.1rem; }
+      .kpis { display:grid; grid-template-columns: repeat(4,minmax(180px,1fr)); gap:18px; margin-bottom:22px; }
+      .card { background: rgba(17,31,51,0.9); border:1px solid var(--line); border-radius:18px; padding:18px; }
+      .card .label { color: var(--muted); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; }
+      .card .value { margin-top:12px; font-size: clamp(1.7rem, 2.2vw, 2.4rem); font-weight:800; }
+      .panel { background: rgba(15,28,45,0.92); border:1px solid var(--line); border-radius:18px; padding:16px 18px 10px; margin-bottom:18px; }
+      .charts-grid { display:grid; grid-template-columns: 1.4fr 1fr; gap:18px; }
+      .chart-box { height: 320px; }
+      .filters { display:grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+      label { display:flex; flex-direction:column; gap:8px; color:var(--muted); font-size:0.85rem; }
+      select { background: rgba(255,255,255,0.03); color: var(--text); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+      .table-wrap { overflow:auto; }
+      table { width:100%; border-collapse:collapse; margin-top:8px; }
+      th, td { padding:12px 10px; border-bottom:1px solid rgba(255,255,255,0.06); text-align:left; }
+      th { color:var(--muted); text-transform:uppercase; font-size:0.78rem; }
+      .status { display:inline-block; padding:6px 9px; border-radius:999px; font-size:0.75rem; font-weight:700; }
+      @media (max-width:980px) { .kpis { grid-template-columns:repeat(2,minmax(180px,1fr)); } .charts-grid { grid-template-columns:1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1>Demografia de Vendas por Região</h1>
+          <div class="subtitle">Dashboard de análise comercial do marketplace Olist</div>
+        </div>
+      </header>
+      <section class="panel">
+        <h3>Filtros dinâmicos</h3>
+        <div class="filters">
+          <label><span>Região</span><select id="filterRegion"></select></label>
+          <label><span>Estado</span><select id="filterState"></select></label>
+          <label><span>Cidade</span><select id="filterCity"></select></label>
+          <label><span>Categoria</span><select id="filterCategory"></select></label>
+        </div>
+      </section>
+      <section id="kpis" class="kpis"></section>
+      <section class="charts-grid">
+        <div class="panel"><h3>Receita por região</h3><div id="revenueChart" class="chart-box"></div></div>
+        <div class="panel"><h3>Pedidos por região</h3><div id="ordersChart" class="chart-box"></div></div>
+        <div class="panel"><h3>Ticket médio por região</h3><div id="ticketChart" class="chart-box"></div></div>
+        <div class="panel"><h3>Estados ativos por região</h3><div id="stateCountChart" class="chart-box"></div></div>
+        <div class="panel"><h3>Categoria mais vendida</h3><div id="categoryChart" class="chart-box"></div></div>
+        <div class="panel"><h3>Top 10 produtos por receita</h3><div id="productChart" class="chart-box"></div></div>
+      </section>
+      <section class="charts-grid" style="margin-top:18px;">
+        <div class="panel">
+          <h3>Detalhamento regional</h3>
+          <div class="table-wrap">
+            <table><thead><tr><th>Região</th><th>Receita</th><th>Pedidos</th><th>Ticket médio</th><th>Estados</th><th>Estado líder</th></tr></thead><tbody id="regionTable"></tbody></table>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Top cidades por faturamento</h3>
+          <div class="table-wrap">
+            <table><thead><tr><th>Cidade</th><th>Estado</th><th>Receita</th><th>Pedidos</th></tr></thead><tbody id="cityTable"></tbody></table>
+          </div>
+        </div>
+      </section>
+      <section class="charts-grid" style="margin-top:18px;">
+        <div class="panel">
+          <h3>Produtos por categoria</h3>
+          <div class="table-wrap">
+            <table><thead><tr><th>Categoria</th><th>Receita</th><th>Quantidade</th><th>Pedidos</th></tr></thead><tbody id="categoryTable"></tbody></table>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Top produtos</h3>
+          <div class="table-wrap">
+            <table><thead><tr><th>Produto</th><th>Categoria</th><th>Receita</th><th>Qtde</th></tr></thead><tbody id="productTable"></tbody></table>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script>
+      const regionColors = { Sudeste: '#5aa2ff', Sul: '#63d59d', Nordeste: '#f4c86f', 'Centro-Oeste': '#9f8cff', Norte: '#ff7d86' };
+      const currency = value => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(Number(value || 0));
+      const integer = value => new Intl.NumberFormat('pt-BR').format(Number(value || 0));
+      let fullData = { states: [], cities: [], regions: [], categories: [], products: [] };
+      let filters = { region: '', state: '', city: '', category: '' };
+      const chartInstances = {};
+
+      function destroyChart(id) {
+        if (chartInstances[id]) { chartInstances[id].destroy(); chartInstances[id] = null; }
+      }
+      function normalizeNumber(v) { const n = Number(v); return Number.isFinite(n) ? n : 0; }
+
+      function getFilteredStateData() {
+        return fullData.states.filter(d => (!filters.region || d.region === filters.region) && (!filters.state || d.state === filters.state));
+      }
+      function getFilteredCityData() {
+        return fullData.cities.filter(d => (!filters.region || d.region === filters.region) && (!filters.state || d.state === filters.state) && (!filters.city || d.city === filters.city));
+      }
+      function getFilteredCategoryData() {
+        return fullData.categories.filter(d => (!filters.region || d.region === filters.region) && (!filters.state || d.state === filters.state) && (!filters.category || d.category === filters.category));
+      }
+      function getFilteredProductData() {
+        return fullData.products.filter(d => (!filters.region || d.region === filters.region) && (!filters.state || d.state === filters.state) && (!filters.category || d.category === filters.category));
+      }
+      function buildRegionSummary() {
+        const map = new Map();
+        getFilteredStateData().forEach(d => {
+          if (!map.has(d.region)) map.set(d.region, { region: d.region, revenue: 0, orders: 0, states: new Set(), topState: null, topStateRevenue: 0, color: regionColors[d.region] || '#5aa2ff' });
+          const item = map.get(d.region);
+          item.revenue += normalizeNumber(d.revenue);
+          item.orders += normalizeNumber(d.orders);
+          item.states.add(d.state);
+          if (!item.topState || normalizeNumber(d.revenue) > item.topStateRevenue) {
+            item.topState = d.state; item.topStateRevenue = normalizeNumber(d.revenue);
+          }
+        });
+        return [...map.values()].map(item => ({...item, avgTicket: item.orders ? item.revenue / item.orders : 0, statesCount: item.states.size})).sort((a,b)=> b.revenue - a.revenue);
+      }
+      function buildCategorySummary() {
+        const map = new Map();
+        getFilteredCategoryData().forEach(d => {
+          const key = d.category || 'Outros';
+          if (!map.has(key)) map.set(key, { category: key, revenue: 0, quantity: 0, orders: 0 });
+          const item = map.get(key); item.revenue += normalizeNumber(d.revenue); item.quantity += normalizeNumber(d.quantity); item.orders += normalizeNumber(d.orders);
+        });
+        return [...map.values()].sort((a,b)=> b.revenue - a.revenue).slice(0,8);
+      }
+      function buildProductSummary() {
+        const map = new Map();
+        getFilteredProductData().forEach(d => {
+          const key = `${d.category}-${d.product_id}`;
+          if (!map.has(key)) map.set(key, { product: d.product_id, category: d.category, revenue: 0, quantity: 0 });
+          const item = map.get(key); item.revenue += normalizeNumber(d.revenue); item.quantity += normalizeNumber(d.quantity);
+        });
+        return [...map.values()].sort((a,b)=>b.revenue-a.revenue).slice(0,10);
+      }
+
+      function renderFilterOptions() {
+        const regionNames = [...new Set(fullData.states.map(d => d.region).filter(Boolean))].sort();
+        const stateNames = [...new Set(fullData.states.map(d => d.state).filter(Boolean))].sort();
+        const cityNames = [...new Set(fullData.cities.map(d => d.city).filter(Boolean))].sort();
+        const categoryNames = [...new Set(fullData.categories.map(d => d.category).filter(Boolean))].sort();
+        const buildOptions = (values, label) => ['<option value="">' + label + '</option>'].concat(values.map(v => `<option value="${v}">${v}</option>`)).join('');
+        document.getElementById('filterRegion').innerHTML = buildOptions(regionNames, 'Todas as regiões');
+        document.getElementById('filterState').innerHTML = buildOptions(stateNames, 'Todos os estados');
+        document.getElementById('filterCity').innerHTML = buildOptions(cityNames, 'Todas as cidades');
+        document.getElementById('filterCategory').innerHTML = buildOptions(categoryNames, 'Todas as categorias');
+        document.getElementById('filterRegion').value = filters.region;
+        document.getElementById('filterState').value = filters.state;
+        document.getElementById('filterCity').value = filters.city;
+        document.getElementById('filterCategory').value = filters.category;
+      }
+      function renderKpis() {
+        const summary = buildRegionSummary();
+        const totalRevenue = summary.reduce((sum, d) => sum + d.revenue, 0);
+        const totalOrders = summary.reduce((sum, d) => sum + d.orders, 0);
+        const avgTicket = totalOrders ? totalRevenue / totalOrders : 0;
+        const statesCount = new Set(getFilteredStateData().map(d => d.state)).size;
+        const cards = [
+          { label: 'Receita total', value: currency(totalRevenue) },
+          { label: 'Pedidos', value: integer(totalOrders) },
+          { label: 'Ticket médio', value: currency(avgTicket) },
+          { label: 'Estados ativos', value: integer(statesCount) }
+        ];
+        document.getElementById('kpis').innerHTML = cards.map(card => `<div class="card"><div class="label">${card.label}</div><div class="value">${card.value}</div></div>`).join('');
+      }
+      function renderRevenueChart() {
+        const summary = buildRegionSummary();
+        destroyChart('revenueChart');
+        chartInstances.revenueChart = new ApexCharts(document.querySelector('#revenueChart'), { chart: { type: 'bar', height: 280, background: 'transparent', toolbar: { show: false }, foreColor: '#edf3ff' }, series: [{ name: 'Receita', data: summary.map(d => d.revenue) }], xaxis: { categories: summary.map(d => d.region), labels: { style: { colors: '#cfe0ff' } } }, yaxis: { labels: { formatter: val => currency(val), style: { colors: '#cfe0ff' } } }, colors: summary.map(d => d.color), plotOptions: { bar: { borderRadius: 10, horizontal: false } }, tooltip: { y: { formatter: val => currency(val) } }, legend: { show: false }, dataLabels: { enabled: false }, grid: { borderColor: 'rgba(255,255,255,0.08)' } });
+        chartInstances.revenueChart.render();
+      }
+      function renderOrdersChart() {
+        const summary = buildRegionSummary();
+        destroyChart('ordersChart');
+        chartInstances.ordersChart = new ApexCharts(document.querySelector('#ordersChart'), { chart: { type: 'area', height: 280, background: 'transparent', toolbar: { show: false }, foreColor: '#edf3ff' }, series: [{ name: 'Pedidos', data: summary.map(d => d.orders) }], xaxis: { categories: summary.map(d => d.region), labels: { style: { colors: '#cfe0ff' } } }, colors: ['#5fe3d7'], fill: { type: 'gradient', gradient: { shade: 'dark', type: 'vertical', gradientToColors: ['#5aa2ff'], opacityFrom: 0.8, opacityTo: 0.2 } }, yaxis: { labels: { formatter: val => integer(val), style: { colors: '#cfe0ff' } } }, tooltip: { y: { formatter: val => `${integer(val)} pedidos` } }, stroke: { curve: 'smooth', width: 3 }, dataLabels: { enabled: false }, grid: { borderColor: 'rgba(255,255,255,0.08)' } });
+        chartInstances.ordersChart.render();
+      }
+      function renderTicketChart() {
+        const summary = buildRegionSummary();
+        destroyChart('ticketChart');
+        chartInstances.ticketChart = new ApexCharts(document.querySelector('#ticketChart'), { chart: { type: 'bar', height: 280, background: 'transparent', toolbar: { show: false }, foreColor: '#edf3ff' }, series: [{ name: 'Ticket médio', data: summary.map(d => Number(d.avgTicket.toFixed(2))) }], xaxis: { categories: summary.map(d => d.region), labels: { style: { colors: '#cfe0ff' } } }, yaxis: { labels: { formatter: val => currency(val), style: { colors: '#cfe0ff' } } }, colors: ['#f4c86f'], plotOptions: { bar: { borderRadius: 10, horizontal: false } }, tooltip: { y: { formatter: val => currency(val) } }, dataLabels: { enabled: false }, grid: { borderColor: 'rgba(255,255,255,0.08)' } });
+        chartInstances.ticketChart.render();
+      }
+      function renderStateCountChart() {
+        const summary = buildRegionSummary();
+        destroyChart('stateCountChart');
+        chartInstances.stateCountChart = new ApexCharts(document.querySelector('#stateCountChart'), { chart: { type: 'radialBar', height: 280, background: 'transparent', toolbar: { show: false }, foreColor: '#edf3ff' }, series: summary.map(d => d.statesCount), labels: summary.map(d => d.region), colors: summary.map(d => d.color), legend: { position: 'bottom', labels: { colors: '#edf3ff' } }, plotOptions: { radialBar: { dataLabels: { total: { show: true, label: 'Total de UFs', formatter: () => String(summary.reduce((sum, d) => sum + d.statesCount, 0)) } } } } });
+        chartInstances.stateCountChart.render();
+      }
+      function renderCategoryChart() {
+        const summary = buildCategorySummary();
+        destroyChart('categoryChart');
+        chartInstances.categoryChart = new ApexCharts(document.querySelector('#categoryChart'), { chart: { type: 'donut', height: 280, background: 'transparent', toolbar: { show:false }, foreColor:'#edf3ff' }, series: summary.map(d => d.revenue), labels: summary.map(d => d.category), colors: ['#5aa2ff', '#63d59d', '#f4c86f', '#9f8cff', '#ff7d86', '#5fe3d7', '#7cc7ff', '#a6eec0'], legend: { position: 'bottom', labels: { colors: '#edf3ff' } }, tooltip: { y: { formatter: val => currency(val) } }, dataLabels: { enabled: true, formatter: val => `${val.toFixed(0)}%` } });
+        chartInstances.categoryChart.render();
+      }
+      function renderProductChart() {
+        const summary = buildProductSummary();
+        destroyChart('productChart');
+        chartInstances.productChart = new ApexCharts(document.querySelector('#productChart'), { chart: { type: 'bar', height: 280, background:'transparent', toolbar:{show:false}, foreColor:'#edf3ff' }, series: [{ name:'Receita', data: summary.map(d => d.revenue) }], xaxis: { categories: summary.map(d => d.product), labels: { style: { colors: '#cfe0ff' }, rotate: -35 } }, yaxis: { labels: { formatter: val => currency(val), style: { colors:'#cfe0ff' } } }, colors: ['#9f8cff'], plotOptions: { bar: { borderRadius: 8, horizontal: false } }, tooltip: { y: { formatter: val => currency(val) } }, dataLabels: { enabled: false }, grid: { borderColor:'rgba(255,255,255,0.08)' } });
+        chartInstances.productChart.render();
+      }
+      function renderRegionTable() {
+        const rows = buildRegionSummary().map(d => `<tr><td><span class="status" style="background:${d.color}20;color:${d.color};">${d.region}</span></td><td>${currency(d.revenue)}</td><td>${integer(d.orders)}</td><td>${currency(d.avgTicket)}</td><td>${d.statesCount}</td><td>${d.topState || '—'}</td></tr>`).join('');
+        document.getElementById('regionTable').innerHTML = rows || '<tr><td colspan="6">Nenhum dado para o filtro atual.</td></tr>';
+      }
+      function renderCityTable() {
+        const rows = getFilteredCityData().sort((a,b)=> b.revenue - a.revenue).slice(0,8).map(d => `<tr><td>${d.city}</td><td>${d.state}</td><td>${currency(d.revenue)}</td><td>${integer(d.orders)}</td></tr>`).join('');
+        document.getElementById('cityTable').innerHTML = rows || '<tr><td colspan="4">Nenhuma cidade para o filtro atual.</td></tr>';
+      }
+      function renderCategoryTable() {
+        const rows = buildCategorySummary().map(d => `<tr><td>${d.category}</td><td>${currency(d.revenue)}</td><td>${integer(d.quantity)}</td><td>${integer(d.orders)}</td></tr>`).join('');
+        document.getElementById('categoryTable').innerHTML = rows || '<tr><td colspan="4">Nenhuma categoria para o filtro atual.</td></tr>';
+      }
+      function renderProductTable() {
+        const rows = buildProductSummary().map(d => `<tr><td>${d.product}</td><td>${d.category}</td><td>${currency(d.revenue)}</td><td>${integer(d.quantity)}</td></tr>`).join('');
+        document.getElementById('productTable').innerHTML = rows || '<tr><td colspan="4">Nenhum produto para o filtro atual.</td></tr>';
+      }
+      function renderDashboard() {
+        renderFilterOptions();
+        renderKpis();
+        renderRevenueChart();
+        renderOrdersChart();
+        renderTicketChart();
+        renderStateCountChart();
+        renderCategoryChart();
+        renderProductChart();
+        renderRegionTable();
+        renderCityTable();
+        renderCategoryTable();
+        renderProductTable();
+      }
+      async function loadDashboardData() {
+        const response = await fetch('./data/dashboard_data.json', { cache: 'no-store' });
+        if (!response.ok) throw new Error('Dados não encontrados');
+        const payload = await response.json();
+        fullData = {
+          states: (payload.states || []).map(d => ({ ...d, state: String(d.state || '').trim(), region: String(d.region || '').trim(), orders: normalizeNumber(d.orders), revenue: normalizeNumber(d.revenue), avgTicket: normalizeNumber(d.avg_ticket ?? d.avgTicket ?? (d.revenue / Math.max(d.orders, 1))) })),
+          cities: (payload.cities || []).map(d => ({ ...d, state: String(d.state || '').trim(), region: String(d.region || '').trim(), city: String(d.city || '').trim(), orders: normalizeNumber(d.orders), revenue: normalizeNumber(d.revenue), avg_ticket: normalizeNumber(d.avg_ticket ?? d.avgTicket ?? (d.revenue / Math.max(d.orders, 1))) })),
+          regions: (payload.regions || []).map(d => ({ ...d, region: String(d.region || '').trim(), orders: normalizeNumber(d.orders), revenue: normalizeNumber(d.revenue), avg_ticket: normalizeNumber(d.avg_ticket ?? d.avgTicket ?? (d.revenue / Math.max(d.orders, 1))) })),
+          categories: (payload.categories || []).map(d => ({ ...d, region: String(d.region || '').trim(), state: String(d.state || '').trim(), category: String(d.category || '').trim(), orders: normalizeNumber(d.orders), quantity: normalizeNumber(d.quantity), revenue: normalizeNumber(d.revenue) })),
+          products: (payload.products || []).map(d => ({ ...d, category: String(d.category || '').trim(), product_id: String(d.product_id || '').trim(), region: String(d.region || '').trim(), state: String(d.state || '').trim(), quantity: normalizeNumber(d.quantity), revenue: normalizeNumber(d.revenue) }))
+        };
+        renderDashboard();
+      }
+      document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('filterRegion').addEventListener('change', e => { filters.region = e.target.value; renderDashboard(); });
+        document.getElementById('filterState').addEventListener('change', e => { filters.state = e.target.value; renderDashboard(); });
+        document.getElementById('filterCity').addEventListener('change', e => { filters.city = e.target.value; renderDashboard(); });
+        document.getElementById('filterCategory').addEventListener('change', e => { filters.category = e.target.value; renderDashboard(); });
+        loadDashboardData().catch(err => { console.error(err); document.getElementById('kpis').innerHTML = '<div class="card"><div class="label">Erro</div><div class="value">Dados indisponíveis</div></div>'; });
+      });
+    </script>
+  </body>
+</html>

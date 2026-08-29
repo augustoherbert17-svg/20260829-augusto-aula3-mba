@@ -1,0 +1,7018 @@
+{
+  "states": [
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "orders": 41746,
+      "revenue": 5921678.12,
+      "avg_ticket": 124.8,
+      "customers": 41746
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "orders": 12852,
+      "revenue": 2129681.98,
+      "avg_ticket": 146.08,
+      "customers": 12852
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "orders": 11635,
+      "revenue": 1856161.49,
+      "avg_ticket": 141.38,
+      "customers": 11635
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "orders": 5466,
+      "revenue": 885826.76,
+      "avg_ticket": 142.07,
+      "customers": 5466
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "orders": 5045,
+      "revenue": 800935.44,
+      "avg_ticket": 139.54,
+      "customers": 5045
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "orders": 3380,
+      "revenue": 611506.67,
+      "avg_ticket": 160.97,
+      "customers": 3380
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "orders": 3637,
+      "revenue": 610213.6,
+      "avg_ticket": 146.12,
+      "customers": 3637
+    },
+    {
+      "state": "DF",
+      "region": "Centro-Oeste",
+      "orders": 2140,
+      "revenue": 353229.44,
+      "avg_ticket": 146.81,
+      "customers": 2140
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "orders": 2020,
+      "revenue": 347706.93,
+      "avg_ticket": 149.04,
+      "customers": 2020
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "orders": 2033,
+      "revenue": 324801.91,
+      "avg_ticket": 143.97,
+      "customers": 2033
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "orders": 1652,
+      "revenue": 322237.69,
+      "avg_ticket": 178.43,
+      "customers": 1652
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "orders": 1336,
+      "revenue": 275606.3,
+      "avg_ticket": 186.47,
+      "customers": 1336
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "orders": 975,
+      "revenue": 217647.11,
+      "avg_ticket": 201.53,
+      "customers": 975
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "orders": 907,
+      "revenue": 186168.96,
+      "avg_ticket": 176.46,
+      "customers": 907
+    },
+    {
+      "state": "MA",
+      "region": "Nordeste",
+      "orders": 747,
+      "revenue": 151171.99,
+      "avg_ticket": 183.46,
+      "customers": 747
+    },
+    {
+      "state": "PB",
+      "region": "Nordeste",
+      "orders": 536,
+      "revenue": 140987.81,
+      "avg_ticket": 234.2,
+      "customers": 536
+    },
+    {
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "orders": 715,
+      "revenue": 135956.67,
+      "avg_ticket": 166.0,
+      "customers": 715
+    },
+    {
+      "state": "PI",
+      "region": "Nordeste",
+      "orders": 495,
+      "revenue": 108132.28,
+      "avg_ticket": 199.51,
+      "customers": 495
+    },
+    {
+      "state": "RN",
+      "region": "Nordeste",
+      "orders": 485,
+      "revenue": 101895.08,
+      "avg_ticket": 192.62,
+      "customers": 485
+    },
+    {
+      "state": "AL",
+      "region": "Nordeste",
+      "orders": 413,
+      "revenue": 96229.4,
+      "avg_ticket": 216.73,
+      "customers": 413
+    },
+    {
+      "state": "SE",
+      "region": "Nordeste",
+      "orders": 350,
+      "revenue": 73032.32,
+      "avg_ticket": 189.69,
+      "customers": 350
+    },
+    {
+      "state": "TO",
+      "region": "Norte",
+      "orders": 280,
+      "revenue": 61354.42,
+      "avg_ticket": 194.78,
+      "customers": 280
+    },
+    {
+      "state": "RO",
+      "region": "Norte",
+      "orders": 253,
+      "revenue": 57558.02,
+      "avg_ticket": 207.04,
+      "customers": 253
+    },
+    {
+      "state": "AM",
+      "region": "Norte",
+      "orders": 148,
+      "revenue": 27835.73,
+      "avg_ticket": 168.7,
+      "customers": 148
+    },
+    {
+      "state": "AC",
+      "region": "Norte",
+      "orders": 81,
+      "revenue": 19669.7,
+      "avg_ticket": 213.8,
+      "customers": 81
+    },
+    {
+      "state": "AP",
+      "region": "Norte",
+      "orders": 68,
+      "revenue": 16262.8,
+      "avg_ticket": 198.33,
+      "customers": 68
+    },
+    {
+      "state": "RR",
+      "region": "Norte",
+      "orders": 46,
+      "revenue": 10064.62,
+      "avg_ticket": 193.55,
+      "customers": 46
+    }
+  ],
+  "regions": [
+    {
+      "region": "Sudeste",
+      "orders": 68266,
+      "revenue": 10232323.5,
+      "avg_ticket": 132.18,
+      "states_count": 4,
+      "customers": 68266
+    },
+    {
+      "region": "Sul",
+      "orders": 14148,
+      "revenue": 2296975.8,
+      "avg_ticket": 142.22,
+      "states_count": 3,
+      "customers": 14148
+    },
+    {
+      "region": "Nordeste",
+      "orders": 9394,
+      "revenue": 1880799.54,
+      "avg_ticket": 180.69,
+      "states_count": 9,
+      "customers": 9394
+    },
+    {
+      "region": "Centro-Oeste",
+      "orders": 5782,
+      "revenue": 1023062.0,
+      "avg_ticket": 154.7,
+      "states_count": 4,
+      "customers": 5782
+    },
+    {
+      "region": "Norte",
+      "orders": 1851,
+      "revenue": 410392.4,
+      "avg_ticket": 198.83,
+      "states_count": 7,
+      "customers": 1851
+    }
+  ],
+  "cities": [
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao paulo",
+      "orders": 15540,
+      "revenue": 2170227.12,
+      "avg_ticket": 121.87,
+      "customers": 15540
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "rio de janeiro",
+      "orders": 6882,
+      "revenue": 1154234.02,
+      "avg_ticket": 147.28,
+      "customers": 6882
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "belo horizonte",
+      "orders": 2773,
+      "revenue": 416733.39,
+      "avg_ticket": 132.55,
+      "customers": 2773
+    },
+    {
+      "state": "DF",
+      "region": "Centro-Oeste",
+      "city": "brasilia",
+      "orders": 2131,
+      "revenue": 352305.14,
+      "avg_ticket": 147.28,
+      "customers": 2131
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "curitiba",
+      "orders": 1521,
+      "revenue": 244739.87,
+      "avg_ticket": 139.77,
+      "customers": 1521
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "porto alegre",
+      "orders": 1379,
+      "revenue": 224064.09,
+      "avg_ticket": 139.0,
+      "customers": 1379
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "salvador",
+      "orders": 1245,
+      "revenue": 216772.4,
+      "avg_ticket": 153.52,
+      "customers": 1245
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "campinas",
+      "orders": 1444,
+      "revenue": 212541.7,
+      "avg_ticket": 128.5,
+      "customers": 1444
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "guarulhos",
+      "orders": 1189,
+      "revenue": 163575.82,
+      "avg_ticket": 123.08,
+      "customers": 1189
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "niteroi",
+      "orders": 849,
+      "revenue": 137919.38,
+      "avg_ticket": 140.73,
+      "customers": 849
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "goiania",
+      "orders": 692,
+      "revenue": 124060.53,
+      "avg_ticket": 151.85,
+      "customers": 692
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao bernardo do campo",
+      "orders": 938,
+      "revenue": 119024.85,
+      "avg_ticket": 112.29,
+      "customers": 938
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "fortaleza",
+      "orders": 654,
+      "revenue": 118646.07,
+      "avg_ticket": 162.98,
+      "customers": 654
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "santos",
+      "orders": 713,
+      "revenue": 111670.21,
+      "avg_ticket": 136.18,
+      "customers": 713
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "recife",
+      "orders": 613,
+      "revenue": 110023.52,
+      "avg_ticket": 162.52,
+      "customers": 613
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "santo andre",
+      "orders": 796,
+      "revenue": 104630.62,
+      "avg_ticket": 117.56,
+      "customers": 796
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "florianopolis",
+      "orders": 570,
+      "revenue": 99925.37,
+      "avg_ticket": 151.4,
+      "customers": 570
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "belem",
+      "orders": 443,
+      "revenue": 95622.12,
+      "avg_ticket": 196.35,
+      "customers": 443
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "osasco",
+      "orders": 746,
+      "revenue": 94000.72,
+      "avg_ticket": 110.59,
+      "customers": 746
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "jundiai",
+      "orders": 565,
+      "revenue": 91406.77,
+      "avg_ticket": 139.34,
+      "customers": 565
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao jose dos campos",
+      "orders": 691,
+      "revenue": 89987.31,
+      "avg_ticket": 115.22,
+      "customers": 691
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sorocaba",
+      "orders": 633,
+      "revenue": 87148.84,
+      "avg_ticket": 123.97,
+      "customers": 633
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "juiz de fora",
+      "orders": 427,
+      "revenue": 75595.07,
+      "avg_ticket": 159.82,
+      "customers": 427
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ribeirao preto",
+      "orders": 510,
+      "revenue": 75408.3,
+      "avg_ticket": 129.57,
+      "customers": 510
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "nova iguacu",
+      "orders": 442,
+      "revenue": 70823.75,
+      "avg_ticket": 140.8,
+      "customers": 442
+    },
+    {
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "city": "campo grande",
+      "orders": 320,
+      "revenue": 65485.25,
+      "avg_ticket": 181.9,
+      "customers": 320
+    },
+    {
+      "state": "MA",
+      "region": "Nordeste",
+      "city": "sao luis",
+      "orders": 353,
+      "revenue": 63411.79,
+      "avg_ticket": 162.18,
+      "customers": 353
+    },
+    {
+      "state": "PB",
+      "region": "Nordeste",
+      "city": "joao pessoa",
+      "orders": 256,
+      "revenue": 63070.91,
+      "avg_ticket": 210.94,
+      "customers": 256
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "vitoria",
+      "orders": 379,
+      "revenue": 62678.33,
+      "avg_ticket": 148.18,
+      "customers": 379
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "sao goncalo",
+      "orders": 409,
+      "revenue": 61607.53,
+      "avg_ticket": 138.76,
+      "customers": 409
+    },
+    {
+      "state": "PI",
+      "region": "Nordeste",
+      "city": "teresina",
+      "orders": 281,
+      "revenue": 60504.35,
+      "avg_ticket": 199.03,
+      "customers": 281
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "piracicaba",
+      "orders": 369,
+      "revenue": 58940.97,
+      "avg_ticket": 142.37,
+      "customers": 369
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "barueri",
+      "orders": 433,
+      "revenue": 58591.64,
+      "avg_ticket": 122.32,
+      "customers": 433
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mogi das cruzes",
+      "orders": 383,
+      "revenue": 58554.66,
+      "avg_ticket": 133.08,
+      "customers": 383
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "contagem",
+      "orders": 426,
+      "revenue": 58393.84,
+      "avg_ticket": 120.65,
+      "customers": 426
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "uberlandia",
+      "orders": 374,
+      "revenue": 56786.09,
+      "avg_ticket": 139.18,
+      "customers": 374
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "vila velha",
+      "orders": 334,
+      "revenue": 56182.64,
+      "avg_ticket": 153.5,
+      "customers": 334
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao jose do rio preto",
+      "orders": 335,
+      "revenue": 53752.12,
+      "avg_ticket": 141.45,
+      "customers": 335
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "londrina",
+      "orders": 306,
+      "revenue": 53105.01,
+      "avg_ticket": 159.47,
+      "customers": 306
+    },
+    {
+      "state": "AL",
+      "region": "Nordeste",
+      "city": "maceio",
+      "orders": 247,
+      "revenue": 53078.08,
+      "avg_ticket": 204.15,
+      "customers": 247
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "maua",
+      "orders": 323,
+      "revenue": 48426.12,
+      "avg_ticket": 139.96,
+      "customers": 323
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "cuiaba",
+      "orders": 248,
+      "revenue": 47104.68,
+      "avg_ticket": 158.6,
+      "customers": 248
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "maringa",
+      "orders": 271,
+      "revenue": 44985.8,
+      "avg_ticket": 141.91,
+      "customers": 271
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "bauru",
+      "orders": 273,
+      "revenue": 44963.34,
+      "avg_ticket": 150.88,
+      "customers": 273
+    },
+    {
+      "state": "SE",
+      "region": "Nordeste",
+      "city": "aracaju",
+      "orders": 225,
+      "revenue": 44598.8,
+      "avg_ticket": 183.53,
+      "customers": 225
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "caxias do sul",
+      "orders": 224,
+      "revenue": 44321.36,
+      "avg_ticket": 176.58,
+      "customers": 224
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "praia grande",
+      "orders": 311,
+      "revenue": 44261.15,
+      "avg_ticket": 126.46,
+      "customers": 311
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "serra",
+      "orders": 285,
+      "revenue": 42965.77,
+      "avg_ticket": 136.83,
+      "customers": 285
+    },
+    {
+      "state": "RN",
+      "region": "Nordeste",
+      "city": "natal",
+      "orders": 207,
+      "revenue": 42851.0,
+      "avg_ticket": 186.31,
+      "customers": 207
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "indaiatuba",
+      "orders": 280,
+      "revenue": 41834.51,
+      "avg_ticket": 127.54,
+      "customers": 280
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "joinville",
+      "orders": 264,
+      "revenue": 40972.07,
+      "avg_ticket": 141.28,
+      "customers": 264
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "taboao da serra",
+      "orders": 296,
+      "revenue": 40400.1,
+      "avg_ticket": 122.8,
+      "customers": 296
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "campos dos goytacazes",
+      "orders": 238,
+      "revenue": 40189.15,
+      "avg_ticket": 155.77,
+      "customers": 238
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "duque de caxias",
+      "orders": 266,
+      "revenue": 39908.05,
+      "avg_ticket": 132.15,
+      "customers": 266
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "petropolis",
+      "orders": 240,
+      "revenue": 39578.93,
+      "avg_ticket": 140.35,
+      "customers": 240
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "divinopolis",
+      "orders": 137,
+      "revenue": 38792.24,
+      "avg_ticket": 236.54,
+      "customers": 137
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "volta redonda",
+      "orders": 232,
+      "revenue": 38645.95,
+      "avg_ticket": 153.97,
+      "customers": 232
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "macae",
+      "orders": 239,
+      "revenue": 37607.25,
+      "avg_ticket": 138.26,
+      "customers": 239
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "marilia",
+      "orders": 196,
+      "revenue": 37493.97,
+      "avg_ticket": 179.4,
+      "customers": 196
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "carapicuiba",
+      "orders": 328,
+      "revenue": 37266.98,
+      "avg_ticket": 99.11,
+      "customers": 328
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "santa maria",
+      "orders": 194,
+      "revenue": 37224.65,
+      "avg_ticket": 162.55,
+      "customers": 194
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao caetano do sul",
+      "orders": 277,
+      "revenue": 36753.34,
+      "avg_ticket": 120.5,
+      "customers": 277
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cotia",
+      "orders": 250,
+      "revenue": 35267.18,
+      "avg_ticket": 126.86,
+      "customers": 250
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "taubate",
+      "orders": 270,
+      "revenue": 34742.91,
+      "avg_ticket": 114.66,
+      "customers": 270
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "betim",
+      "orders": 203,
+      "revenue": 34349.92,
+      "avg_ticket": 155.43,
+      "customers": 203
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao carlos",
+      "orders": 236,
+      "revenue": 34193.07,
+      "avg_ticket": 126.17,
+      "customers": 236
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "diadema",
+      "orders": 286,
+      "revenue": 33993.36,
+      "avg_ticket": 103.01,
+      "customers": 286
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "guaruja",
+      "orders": 226,
+      "revenue": 33687.81,
+      "avg_ticket": 129.07,
+      "customers": 226
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "uberaba",
+      "orders": 191,
+      "revenue": 33337.75,
+      "avg_ticket": 156.52,
+      "customers": 191
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "feira de santana",
+      "orders": 185,
+      "revenue": 32466.8,
+      "avg_ticket": 164.81,
+      "customers": 185
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "canoas",
+      "orders": 210,
+      "revenue": 31982.83,
+      "avg_ticket": 137.27,
+      "customers": 210
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "nova friburgo",
+      "orders": 152,
+      "revenue": 31585.08,
+      "avg_ticket": 193.77,
+      "customers": 152
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "montes claros",
+      "orders": 211,
+      "revenue": 31487.39,
+      "avg_ticket": 131.75,
+      "customers": 211
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "presidente prudente",
+      "orders": 161,
+      "revenue": 29912.29,
+      "avg_ticket": 165.26,
+      "customers": 161
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "blumenau",
+      "orders": 188,
+      "revenue": 29242.92,
+      "avg_ticket": 137.29,
+      "customers": 188
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "suzano",
+      "orders": 234,
+      "revenue": 29068.74,
+      "avg_ticket": 113.11,
+      "customers": 234
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "americana",
+      "orders": 224,
+      "revenue": 28679.73,
+      "avg_ticket": 109.46,
+      "customers": 224
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "cascavel",
+      "orders": 148,
+      "revenue": 27649.61,
+      "avg_ticket": 155.33,
+      "customers": 148
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "pelotas",
+      "orders": 186,
+      "revenue": 27356.59,
+      "avg_ticket": 131.52,
+      "customers": 186
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "limeira",
+      "orders": 190,
+      "revenue": 26374.17,
+      "avg_ticket": 118.27,
+      "customers": 190
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "santana de parnaiba",
+      "orders": 185,
+      "revenue": 26256.09,
+      "avg_ticket": 123.27,
+      "customers": 185
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ipatinga",
+      "orders": 171,
+      "revenue": 26176.78,
+      "avg_ticket": 129.59,
+      "customers": 171
+    },
+    {
+      "state": "RO",
+      "region": "Norte",
+      "city": "porto velho",
+      "orders": 113,
+      "revenue": 26121.92,
+      "avg_ticket": 210.66,
+      "customers": 113
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "franca",
+      "orders": 161,
+      "revenue": 25805.32,
+      "avg_ticket": 129.67,
+      "customers": 161
+    },
+    {
+      "state": "AM",
+      "region": "Norte",
+      "city": "manaus",
+      "orders": 140,
+      "revenue": 25793.06,
+      "avg_ticket": 165.34,
+      "customers": 140
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "jaboatao dos guararapes",
+      "orders": 135,
+      "revenue": 25672.86,
+      "avg_ticket": 178.28,
+      "customers": 135
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "valinhos",
+      "orders": 183,
+      "revenue": 25660.62,
+      "avg_ticket": 118.8,
+      "customers": 183
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sumare",
+      "orders": 183,
+      "revenue": 24618.78,
+      "avg_ticket": 120.09,
+      "customers": 183
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "sao jose",
+      "orders": 169,
+      "revenue": 24347.43,
+      "avg_ticket": 122.97,
+      "customers": 169
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "pouso alegre",
+      "orders": 131,
+      "revenue": 24195.41,
+      "avg_ticket": 163.48,
+      "customers": 131
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "rio das ostras",
+      "orders": 137,
+      "revenue": 23827.82,
+      "avg_ticket": 150.81,
+      "customers": 137
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "atibaia",
+      "orders": 159,
+      "revenue": 23786.41,
+      "avg_ticket": 129.98,
+      "customers": 159
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao vicente",
+      "orders": 163,
+      "revenue": 23743.4,
+      "avg_ticket": 133.39,
+      "customers": 163
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "nova lima",
+      "orders": 98,
+      "revenue": 23287.84,
+      "avg_ticket": 223.92,
+      "customers": 98
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "embu das artes",
+      "orders": 165,
+      "revenue": 23246.64,
+      "avg_ticket": 132.08,
+      "customers": 165
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "araraquara",
+      "orders": 155,
+      "revenue": 23201.75,
+      "avg_ticket": 128.9,
+      "customers": 155
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "governador valadares",
+      "orders": 141,
+      "revenue": 23184.61,
+      "avg_ticket": 152.53,
+      "customers": 141
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "rio claro",
+      "orders": 154,
+      "revenue": 23147.57,
+      "avg_ticket": 128.6,
+      "customers": 154
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "barra mansa",
+      "orders": 123,
+      "revenue": 23042.8,
+      "avg_ticket": 170.69,
+      "customers": 123
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "novo hamburgo",
+      "orders": 123,
+      "revenue": 22932.32,
+      "avg_ticket": 154.95,
+      "customers": 123
+    },
+    {
+      "state": "PB",
+      "region": "Nordeste",
+      "city": "campina grande",
+      "orders": 68,
+      "revenue": 22783.29,
+      "avg_ticket": 303.78,
+      "customers": 68
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "braganca paulista",
+      "orders": 146,
+      "revenue": 22683.23,
+      "avg_ticket": 141.77,
+      "customers": 146
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "ponta grossa",
+      "orders": 143,
+      "revenue": 22152.28,
+      "avg_ticket": 135.9,
+      "customers": 143
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "itajai",
+      "orders": 120,
+      "revenue": 22126.97,
+      "avg_ticket": 171.53,
+      "customers": 120
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "sao joao de meriti",
+      "orders": 134,
+      "revenue": 22001.11,
+      "avg_ticket": 141.94,
+      "customers": 134
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itaquaquecetuba",
+      "orders": 172,
+      "revenue": 21929.33,
+      "avg_ticket": 121.83,
+      "customers": 172
+    },
+    {
+      "state": "TO",
+      "region": "Norte",
+      "city": "palmas",
+      "orders": 91,
+      "revenue": 21790.37,
+      "avg_ticket": 198.09,
+      "customers": 91
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "gravatai",
+      "orders": 112,
+      "revenue": 21719.36,
+      "avg_ticket": 182.52,
+      "customers": 112
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "angra dos reis",
+      "orders": 85,
+      "revenue": 21654.73,
+      "avg_ticket": 202.38,
+      "customers": 85
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "jacarei",
+      "orders": 194,
+      "revenue": 21445.29,
+      "avg_ticket": 101.16,
+      "customers": 194
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "ananindeua",
+      "orders": 88,
+      "revenue": 21236.85,
+      "avg_ticket": 216.7,
+      "customers": 88
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itapevi",
+      "orders": 170,
+      "revenue": 21151.41,
+      "avg_ticket": 108.47,
+      "customers": 170
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "cariacica",
+      "orders": 139,
+      "revenue": 20593.75,
+      "avg_ticket": 131.17,
+      "customers": 139
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "teresopolis",
+      "orders": 120,
+      "revenue": 20266.36,
+      "avg_ticket": 157.1,
+      "customers": 120
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "sete lagoas",
+      "orders": 128,
+      "revenue": 20239.32,
+      "avg_ticket": 145.61,
+      "customers": 128
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "anapolis",
+      "orders": 113,
+      "revenue": 20097.51,
+      "avg_ticket": 158.25,
+      "customers": 113
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "cabo frio",
+      "orders": 117,
+      "revenue": 20078.22,
+      "avg_ticket": 150.96,
+      "customers": 117
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "pocos de caldas",
+      "orders": 122,
+      "revenue": 20016.03,
+      "avg_ticket": 132.56,
+      "customers": 122
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "vitoria da conquista",
+      "orders": 92,
+      "revenue": 19549.93,
+      "avg_ticket": 186.19,
+      "customers": 92
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "aracatuba",
+      "orders": 141,
+      "revenue": 19457.08,
+      "avg_ticket": 119.37,
+      "customers": 141
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "rio grande",
+      "orders": 125,
+      "revenue": 19450.49,
+      "avg_ticket": 147.35,
+      "customers": 125
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "balneario camboriu",
+      "orders": 100,
+      "revenue": 19408.9,
+      "avg_ticket": 163.1,
+      "customers": 100
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "patos de minas",
+      "orders": 100,
+      "revenue": 19346.98,
+      "avg_ticket": 186.03,
+      "customers": 100
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "araruama",
+      "orders": 77,
+      "revenue": 19196.05,
+      "avg_ticket": 215.69,
+      "customers": 77
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "cachoeiro de itapemirim",
+      "orders": 122,
+      "revenue": 19171.42,
+      "avg_ticket": 142.01,
+      "customers": 122
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "botucatu",
+      "orders": 101,
+      "revenue": 19053.08,
+      "avg_ticket": 168.61,
+      "customers": 101
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "paulinia",
+      "orders": 130,
+      "revenue": 18790.84,
+      "avg_ticket": 130.49,
+      "customers": 130
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "mage",
+      "orders": 111,
+      "revenue": 18762.55,
+      "avg_ticket": 141.07,
+      "customers": 111
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "hortolandia",
+      "orders": 145,
+      "revenue": 18748.57,
+      "avg_ticket": 117.92,
+      "customers": 145
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "vicosa",
+      "orders": 89,
+      "revenue": 18649.72,
+      "avg_ticket": 175.94,
+      "customers": 89
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "marica",
+      "orders": 139,
+      "revenue": 18560.53,
+      "avg_ticket": 120.52,
+      "customers": 139
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "passo fundo",
+      "orders": 113,
+      "revenue": 18163.87,
+      "avg_ticket": 140.81,
+      "customers": 113
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "criciuma",
+      "orders": 93,
+      "revenue": 17812.23,
+      "avg_ticket": 157.63,
+      "customers": 93
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "sao jose dos pinhais",
+      "orders": 133,
+      "revenue": 17763.44,
+      "avg_ticket": 124.22,
+      "customers": 133
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "chapeco",
+      "orders": 103,
+      "revenue": 17750.75,
+      "avg_ticket": 140.88,
+      "customers": 103
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ferraz de vasconcelos",
+      "orders": 111,
+      "revenue": 17635.78,
+      "avg_ticket": 138.86,
+      "customers": 111
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "aparecida de goiania",
+      "orders": 110,
+      "revenue": 16992.24,
+      "avg_ticket": 139.28,
+      "customers": 110
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "petrolina",
+      "orders": 65,
+      "revenue": 16948.97,
+      "avg_ticket": 245.64,
+      "customers": 65
+    },
+    {
+      "state": "AC",
+      "region": "Norte",
+      "city": "rio branco",
+      "orders": 70,
+      "revenue": 16917.55,
+      "avg_ticket": 216.89,
+      "customers": 70
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "birigui",
+      "orders": 79,
+      "revenue": 16626.83,
+      "avg_ticket": 175.02,
+      "customers": 79
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "guaratingueta",
+      "orders": 98,
+      "revenue": 16593.2,
+      "avg_ticket": 158.03,
+      "customers": 98
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "belford roxo",
+      "orders": 111,
+      "revenue": 16552.32,
+      "avg_ticket": 136.8,
+      "customers": 111
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "itajuba",
+      "orders": 94,
+      "revenue": 16505.2,
+      "avg_ticket": 152.83,
+      "customers": 94
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "resende",
+      "orders": 117,
+      "revenue": 16496.72,
+      "avg_ticket": 120.41,
+      "customers": 117
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "varginha",
+      "orders": 89,
+      "revenue": 16326.88,
+      "avg_ticket": 164.92,
+      "customers": 89
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "nilopolis",
+      "orders": 107,
+      "revenue": 16117.68,
+      "avg_ticket": 136.59,
+      "customers": 107
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "olinda",
+      "orders": 93,
+      "revenue": 15650.04,
+      "avg_ticket": 159.69,
+      "customers": 93
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "caraguatatuba",
+      "orders": 89,
+      "revenue": 15499.29,
+      "avg_ticket": 142.2,
+      "customers": 89
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "jaragua do sul",
+      "orders": 89,
+      "revenue": 15356.05,
+      "avg_ticket": 138.34,
+      "customers": 89
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "lavras",
+      "orders": 83,
+      "revenue": 15307.96,
+      "avg_ticket": 161.14,
+      "customers": 83
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "caieiras",
+      "orders": 102,
+      "revenue": 15204.12,
+      "avg_ticket": 146.19,
+      "customers": 102
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "araras",
+      "orders": 94,
+      "revenue": 15187.25,
+      "avg_ticket": 133.22,
+      "customers": 94
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "araxa",
+      "orders": 78,
+      "revenue": 15147.01,
+      "avg_ticket": 166.45,
+      "customers": 78
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "santa barbara d'oeste",
+      "orders": 119,
+      "revenue": 14980.13,
+      "avg_ticket": 110.96,
+      "customers": 119
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ribeirao das neves",
+      "orders": 101,
+      "revenue": 14887.61,
+      "avg_ticket": 125.11,
+      "customers": 101
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "pindamonhangaba",
+      "orders": 101,
+      "revenue": 14840.34,
+      "avg_ticket": 138.69,
+      "customers": 101
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itu",
+      "orders": 136,
+      "revenue": 14718.08,
+      "avg_ticket": 100.12,
+      "customers": 136
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "porto seguro",
+      "orders": 41,
+      "revenue": 14364.42,
+      "avg_ticket": 281.66,
+      "customers": 41
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "linhares",
+      "orders": 65,
+      "revenue": 14326.81,
+      "avg_ticket": 186.06,
+      "customers": 65
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "barbacena",
+      "orders": 80,
+      "revenue": 14321.7,
+      "avg_ticket": 157.38,
+      "customers": 80
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ourinhos",
+      "orders": 80,
+      "revenue": 14316.78,
+      "avg_ticket": 152.31,
+      "customers": 80
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "rondonopolis",
+      "orders": 65,
+      "revenue": 14105.63,
+      "avg_ticket": 193.23,
+      "customers": 65
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itapetininga",
+      "orders": 78,
+      "revenue": 14048.45,
+      "avg_ticket": 149.45,
+      "customers": 78
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mogi-guacu",
+      "orders": 93,
+      "revenue": 13972.33,
+      "avg_ticket": 131.81,
+      "customers": 93
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "foz do iguacu",
+      "orders": 87,
+      "revenue": 13902.67,
+      "avg_ticket": 141.86,
+      "customers": 87
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "assis",
+      "orders": 84,
+      "revenue": 13819.31,
+      "avg_ticket": 136.82,
+      "customers": 84
+    },
+    {
+      "state": "AP",
+      "region": "Norte",
+      "city": "macapa",
+      "orders": 54,
+      "revenue": 13666.03,
+      "avg_ticket": 220.42,
+      "customers": 54
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itatiba",
+      "orders": 97,
+      "revenue": 13634.01,
+      "avg_ticket": 127.42,
+      "customers": 97
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "lages",
+      "orders": 84,
+      "revenue": 13616.22,
+      "avg_ticket": 143.33,
+      "customers": 84
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao joao da boa vista",
+      "orders": 82,
+      "revenue": 13608.18,
+      "avg_ticket": 143.24,
+      "customers": 82
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "santa luzia",
+      "orders": 93,
+      "revenue": 13575.69,
+      "avg_ticket": 129.29,
+      "customers": 93
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "palhoca",
+      "orders": 95,
+      "revenue": 13550.25,
+      "avg_ticket": 119.91,
+      "customers": 95
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "sobral",
+      "orders": 36,
+      "revenue": 13295.73,
+      "avg_ticket": 369.33,
+      "customers": 36
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "sao leopoldo",
+      "orders": 105,
+      "revenue": 13225.18,
+      "avg_ticket": 115.0,
+      "customers": 105
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "amparo",
+      "orders": 67,
+      "revenue": 13001.82,
+      "avg_ticket": 175.7,
+      "customers": 67
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "barreiras",
+      "orders": 52,
+      "revenue": 12945.76,
+      "avg_ticket": 219.42,
+      "customers": 52
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "itabira",
+      "orders": 79,
+      "revenue": 12741.86,
+      "avg_ticket": 134.12,
+      "customers": 79
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "tatui",
+      "orders": 75,
+      "revenue": 12732.34,
+      "avg_ticket": 153.4,
+      "customers": 75
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "varzea paulista",
+      "orders": 80,
+      "revenue": 12659.48,
+      "avg_ticket": 148.94,
+      "customers": 80
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "muriae",
+      "orders": 64,
+      "revenue": 12616.09,
+      "avg_ticket": 170.49,
+      "customers": 64
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "caruaru",
+      "orders": 64,
+      "revenue": 12579.23,
+      "avg_ticket": 155.3,
+      "customers": 64
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itanhaem",
+      "orders": 80,
+      "revenue": 12338.12,
+      "avg_ticket": 116.4,
+      "customers": 80
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "votorantim",
+      "orders": 85,
+      "revenue": 12245.15,
+      "avg_ticket": 123.69,
+      "customers": 85
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "salto",
+      "orders": 95,
+      "revenue": 12186.32,
+      "avg_ticket": 119.47,
+      "customers": 95
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "tubarao",
+      "orders": 60,
+      "revenue": 12125.77,
+      "avg_ticket": 180.98,
+      "customers": 60
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "araguari",
+      "orders": 54,
+      "revenue": 12048.94,
+      "avg_ticket": 207.74,
+      "customers": 54
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "guarapari",
+      "orders": 67,
+      "revenue": 12021.14,
+      "avg_ticket": 162.45,
+      "customers": 67
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "santa cruz do sul",
+      "orders": 62,
+      "revenue": 11974.65,
+      "avg_ticket": 149.68,
+      "customers": 62
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "franco da rocha",
+      "orders": 109,
+      "revenue": 11893.33,
+      "avg_ticket": 103.42,
+      "customers": 109
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "rio verde",
+      "orders": 66,
+      "revenue": 11834.95,
+      "avg_ticket": 130.05,
+      "customers": 66
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ribeirao pires",
+      "orders": 109,
+      "revenue": 11780.63,
+      "avg_ticket": 98.17,
+      "customers": 109
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cacapava",
+      "orders": 74,
+      "revenue": 11752.65,
+      "avg_ticket": 136.66,
+      "customers": 74
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "toledo",
+      "orders": 71,
+      "revenue": 11688.66,
+      "avg_ticket": 153.8,
+      "customers": 71
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "gaspar",
+      "orders": 30,
+      "revenue": 11633.61,
+      "avg_ticket": 276.99,
+      "customers": 30
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cajamar",
+      "orders": 101,
+      "revenue": 11598.22,
+      "avg_ticket": 100.85,
+      "customers": 101
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "catanduva",
+      "orders": 75,
+      "revenue": 11430.29,
+      "avg_ticket": 139.39,
+      "customers": 75
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "jatai",
+      "orders": 54,
+      "revenue": 11337.94,
+      "avg_ticket": 188.97,
+      "customers": 54
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "lauro de freitas",
+      "orders": 75,
+      "revenue": 11270.58,
+      "avg_ticket": 132.6,
+      "customers": 75
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "caratinga",
+      "orders": 62,
+      "revenue": 11211.45,
+      "avg_ticket": 157.91,
+      "customers": 62
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "conselheiro lafaiete",
+      "orders": 84,
+      "revenue": 11192.38,
+      "avg_ticket": 128.65,
+      "customers": 84
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "ilheus",
+      "orders": 72,
+      "revenue": 11018.06,
+      "avg_ticket": 126.64,
+      "customers": 72
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "cachoeirinha",
+      "orders": 72,
+      "revenue": 10975.34,
+      "avg_ticket": 130.66,
+      "customers": 72
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao roque",
+      "orders": 79,
+      "revenue": 10927.99,
+      "avg_ticket": 120.09,
+      "customers": 79
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "mesquita",
+      "orders": 75,
+      "revenue": 10927.32,
+      "avg_ticket": 115.02,
+      "customers": 75
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "barretos",
+      "orders": 73,
+      "revenue": 10860.64,
+      "avg_ticket": 129.29,
+      "customers": 73
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "paranagua",
+      "orders": 60,
+      "revenue": 10851.56,
+      "avg_ticket": 148.65,
+      "customers": 60
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "jau",
+      "orders": 74,
+      "revenue": 10847.52,
+      "avg_ticket": 129.14,
+      "customers": 74
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "poa",
+      "orders": 85,
+      "revenue": 10803.8,
+      "avg_ticket": 108.04,
+      "customers": 85
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "bage",
+      "orders": 65,
+      "revenue": 10791.9,
+      "avg_ticket": 163.51,
+      "customers": 65
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "francisco morato",
+      "orders": 100,
+      "revenue": 10781.31,
+      "avg_ticket": 98.91,
+      "customers": 100
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "vinhedo",
+      "orders": 95,
+      "revenue": 10718.83,
+      "avg_ticket": 93.21,
+      "customers": 95
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "pato branco",
+      "orders": 53,
+      "revenue": 10599.58,
+      "avg_ticket": 160.6,
+      "customers": 53
+    },
+    {
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "city": "dourados",
+      "orders": 64,
+      "revenue": 10596.64,
+      "avg_ticket": 143.2,
+      "customers": 64
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "bertioga",
+      "orders": 49,
+      "revenue": 10590.62,
+      "avg_ticket": 199.82,
+      "customers": 49
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "lins",
+      "orders": 55,
+      "revenue": 10399.73,
+      "avg_ticket": 167.74,
+      "customers": 55
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mairipora",
+      "orders": 75,
+      "revenue": 10345.67,
+      "avg_ticket": 124.65,
+      "customers": 75
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ubatuba",
+      "orders": 76,
+      "revenue": 10303.16,
+      "avg_ticket": 118.43,
+      "customers": 76
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itapecerica da serra",
+      "orders": 98,
+      "revenue": 10245.85,
+      "avg_ticket": 94.0,
+      "customers": 98
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "paracatu",
+      "orders": 63,
+      "revenue": 10182.22,
+      "avg_ticket": 132.24,
+      "customers": 63
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mogi mirim",
+      "orders": 76,
+      "revenue": 10178.05,
+      "avg_ticket": 116.99,
+      "customers": 76
+    },
+    {
+      "state": "AL",
+      "region": "Nordeste",
+      "city": "arapiraca",
+      "orders": 29,
+      "revenue": 10150.03,
+      "avg_ticket": 298.53,
+      "customers": 29
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "itabuna",
+      "orders": 62,
+      "revenue": 10149.32,
+      "avg_ticket": 151.48,
+      "customers": 62
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "pinhais",
+      "orders": 69,
+      "revenue": 10146.84,
+      "avg_ticket": 137.12,
+      "customers": 69
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao sebastiao",
+      "orders": 60,
+      "revenue": 10132.41,
+      "avg_ticket": 133.32,
+      "customers": 60
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "guarapuava",
+      "orders": 65,
+      "revenue": 10117.63,
+      "avg_ticket": 133.13,
+      "customers": 65
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "manhuacu",
+      "orders": 65,
+      "revenue": 10066.6,
+      "avg_ticket": 129.06,
+      "customers": 65
+    },
+    {
+      "state": "RR",
+      "region": "Norte",
+      "city": "boa vista",
+      "orders": 45,
+      "revenue": 9892.93,
+      "avg_ticket": 193.98,
+      "customers": 45
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "sao joao del rei",
+      "orders": 67,
+      "revenue": 9889.99,
+      "avg_ticket": 133.65,
+      "customers": 67
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "pirassununga",
+      "orders": 69,
+      "revenue": 9866.23,
+      "avg_ticket": 133.33,
+      "customers": 69
+    },
+    {
+      "state": "TO",
+      "region": "Norte",
+      "city": "araguaina",
+      "orders": 41,
+      "revenue": 9848.63,
+      "avg_ticket": 240.21,
+      "customers": 41
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "jaguariuna",
+      "orders": 62,
+      "revenue": 9798.35,
+      "avg_ticket": 120.97,
+      "customers": 62
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "votuporanga",
+      "orders": 63,
+      "revenue": 9740.19,
+      "avg_ticket": 128.16,
+      "customers": 63
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "lagoa santa",
+      "orders": 59,
+      "revenue": 9721.16,
+      "avg_ticket": 147.29,
+      "customers": 59
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "brusque",
+      "orders": 60,
+      "revenue": 9714.82,
+      "avg_ticket": 154.2,
+      "customers": 60
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "avare",
+      "orders": 64,
+      "revenue": 9713.47,
+      "avg_ticket": 138.76,
+      "customers": 64
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "jandira",
+      "orders": 85,
+      "revenue": 9658.31,
+      "avg_ticket": 96.58,
+      "customers": 85
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "videira",
+      "orders": 47,
+      "revenue": 9611.89,
+      "avg_ticket": 174.76,
+      "customers": 47
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "teofilo otoni",
+      "orders": 75,
+      "revenue": 9586.63,
+      "avg_ticket": 101.99,
+      "customers": 75
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "luis eduardo magalhaes",
+      "orders": 36,
+      "revenue": 9538.69,
+      "avg_ticket": 221.83,
+      "customers": 36
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "lorena",
+      "orders": 83,
+      "revenue": 9471.61,
+      "avg_ticket": 100.76,
+      "customers": 83
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "lajeado",
+      "orders": 50,
+      "revenue": 9440.38,
+      "avg_ticket": 165.62,
+      "customers": 50
+    },
+    {
+      "state": "RN",
+      "region": "Nordeste",
+      "city": "parnamirim",
+      "orders": 59,
+      "revenue": 9400.97,
+      "avg_ticket": 142.44,
+      "customers": 59
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "itauna",
+      "orders": 57,
+      "revenue": 9236.13,
+      "avg_ticket": 144.31,
+      "customers": 57
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "colombo",
+      "orders": 62,
+      "revenue": 9174.64,
+      "avg_ticket": 122.33,
+      "customers": 62
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "leme",
+      "orders": 50,
+      "revenue": 9157.01,
+      "avg_ticket": 172.77,
+      "customers": 50
+    },
+    {
+      "state": "MA",
+      "region": "Nordeste",
+      "city": "imperatriz",
+      "orders": 40,
+      "revenue": 9144.78,
+      "avg_ticket": 207.84,
+      "customers": 40
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "nova serrana",
+      "orders": 51,
+      "revenue": 9127.5,
+      "avg_ticket": 157.37,
+      "customers": 51
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "timoteo",
+      "orders": 54,
+      "revenue": 9041.12,
+      "avg_ticket": 143.51,
+      "customers": 54
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "juazeiro",
+      "orders": 44,
+      "revenue": 8954.58,
+      "avg_ticket": 182.75,
+      "customers": 44
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "apucarana",
+      "orders": 52,
+      "revenue": 8810.9,
+      "avg_ticket": 133.5,
+      "customers": 52
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "camacari",
+      "orders": 61,
+      "revenue": 8799.87,
+      "avg_ticket": 117.33,
+      "customers": 61
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "aruja",
+      "orders": 69,
+      "revenue": 8722.18,
+      "avg_ticket": 113.28,
+      "customers": 69
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "francisco beltrao",
+      "orders": 52,
+      "revenue": 8639.09,
+      "avg_ticket": 146.43,
+      "customers": 52
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itapira",
+      "orders": 55,
+      "revenue": 8605.02,
+      "avg_ticket": 143.42,
+      "customers": 55
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "juazeiro do norte",
+      "orders": 34,
+      "revenue": 8586.07,
+      "avg_ticket": 220.16,
+      "customers": 34
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "campo mourao",
+      "orders": 56,
+      "revenue": 8579.69,
+      "avg_ticket": 134.06,
+      "customers": 56
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "boituva",
+      "orders": 50,
+      "revenue": 8556.88,
+      "avg_ticket": 152.8,
+      "customers": 50
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "colatina",
+      "orders": 65,
+      "revenue": 8552.72,
+      "avg_ticket": 105.59,
+      "customers": 65
+    },
+    {
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "city": "tres lagoas",
+      "orders": 42,
+      "revenue": 8544.95,
+      "avg_ticket": 181.81,
+      "customers": 42
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ibirite",
+      "orders": 50,
+      "revenue": 8536.72,
+      "avg_ticket": 167.39,
+      "customers": 50
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "matao",
+      "orders": 52,
+      "revenue": 8449.77,
+      "avg_ticket": 145.69,
+      "customers": 52
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "itaborai",
+      "orders": 60,
+      "revenue": 8432.21,
+      "avg_ticket": 131.75,
+      "customers": 60
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "fernandopolis",
+      "orders": 53,
+      "revenue": 8409.21,
+      "avg_ticket": 144.99,
+      "customers": 53
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "paranavai",
+      "orders": 47,
+      "revenue": 8379.45,
+      "avg_ticket": 147.01,
+      "customers": 47
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "bento goncalves",
+      "orders": 56,
+      "revenue": 8359.35,
+      "avg_ticket": 132.69,
+      "customers": 56
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ouro preto",
+      "orders": 57,
+      "revenue": 8316.72,
+      "avg_ticket": 127.95,
+      "customers": 57
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "joao monlevade",
+      "orders": 51,
+      "revenue": 8264.99,
+      "avg_ticket": 140.08,
+      "customers": 51
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "viamao",
+      "orders": 73,
+      "revenue": 8191.93,
+      "avg_ticket": 96.38,
+      "customers": 73
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cubatao",
+      "orders": 79,
+      "revenue": 8171.42,
+      "avg_ticket": 93.92,
+      "customers": 79
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "varzea grande",
+      "orders": 41,
+      "revenue": 8163.1,
+      "avg_ticket": 173.68,
+      "customers": 41
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "patrocinio",
+      "orders": 47,
+      "revenue": 8108.2,
+      "avg_ticket": 144.79,
+      "customers": 47
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ponte nova",
+      "orders": 41,
+      "revenue": 8090.34,
+      "avg_ticket": 172.13,
+      "customers": 41
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "tres rios",
+      "orders": 40,
+      "revenue": 8084.49,
+      "avg_ticket": 202.11,
+      "customers": 40
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "itaperuna",
+      "orders": 47,
+      "revenue": 8081.54,
+      "avg_ticket": 149.66,
+      "customers": 47
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "unai",
+      "orders": 54,
+      "revenue": 8064.51,
+      "avg_ticket": 141.48,
+      "customers": 54
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "sinop",
+      "orders": 46,
+      "revenue": 8052.42,
+      "avg_ticket": 143.79,
+      "customers": 46
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sertaozinho",
+      "orders": 62,
+      "revenue": 8003.77,
+      "avg_ticket": 108.16,
+      "customers": 62
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "para de minas",
+      "orders": 37,
+      "revenue": 7994.59,
+      "avg_ticket": 194.99,
+      "customers": 37
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "eunapolis",
+      "orders": 38,
+      "revenue": 7916.78,
+      "avg_ticket": 188.49,
+      "customers": 38
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "erechim",
+      "orders": 58,
+      "revenue": 7883.78,
+      "avg_ticket": 125.14,
+      "customers": 58
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "jaboticabal",
+      "orders": 54,
+      "revenue": 7874.53,
+      "avg_ticket": 131.24,
+      "customers": 54
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "peruibe",
+      "orders": 44,
+      "revenue": 7865.64,
+      "avg_ticket": 122.9,
+      "customers": 44
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "pirapora",
+      "orders": 42,
+      "revenue": 7842.16,
+      "avg_ticket": 160.04,
+      "customers": 42
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "paulo afonso",
+      "orders": 40,
+      "revenue": 7842.13,
+      "avg_ticket": 174.27,
+      "customers": 40
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "jacobina",
+      "orders": 24,
+      "revenue": 7766.1,
+      "avg_ticket": 323.59,
+      "customers": 24
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cosmopolis",
+      "orders": 52,
+      "revenue": 7751.95,
+      "avg_ticket": 129.2,
+      "customers": 52
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "uba",
+      "orders": 53,
+      "revenue": 7734.0,
+      "avg_ticket": 113.74,
+      "customers": 53
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "sao mateus",
+      "orders": 48,
+      "revenue": 7679.63,
+      "avg_ticket": 153.59,
+      "customers": 48
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "andradina",
+      "orders": 43,
+      "revenue": 7651.94,
+      "avg_ticket": 150.04,
+      "customers": 43
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "lencois paulista",
+      "orders": 45,
+      "revenue": 7565.48,
+      "avg_ticket": 164.47,
+      "customers": 45
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "itaguai",
+      "orders": 48,
+      "revenue": 7537.0,
+      "avg_ticket": 150.74,
+      "customers": 48
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "paracambi",
+      "orders": 35,
+      "revenue": 7516.23,
+      "avg_ticket": 208.78,
+      "customers": 35
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "navegantes",
+      "orders": 31,
+      "revenue": 7500.85,
+      "avg_ticket": 208.36,
+      "customers": 31
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "tupa",
+      "orders": 53,
+      "revenue": 7490.94,
+      "avg_ticket": 122.8,
+      "customers": 53
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "arapongas",
+      "orders": 35,
+      "revenue": 7479.9,
+      "avg_ticket": 182.44,
+      "customers": 35
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "esteio",
+      "orders": 41,
+      "revenue": 7466.14,
+      "avg_ticket": 162.31,
+      "customers": 41
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cruzeiro",
+      "orders": 56,
+      "revenue": 7458.77,
+      "avg_ticket": 109.69,
+      "customers": 56
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "alagoinhas",
+      "orders": 40,
+      "revenue": 7428.33,
+      "avg_ticket": 172.75,
+      "customers": 40
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "valenca",
+      "orders": 35,
+      "revenue": 7406.42,
+      "avg_ticket": 200.17,
+      "customers": 35
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "queimados",
+      "orders": 54,
+      "revenue": 7380.4,
+      "avg_ticket": 111.82,
+      "customers": 54
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "alvorada",
+      "orders": 50,
+      "revenue": 7368.62,
+      "avg_ticket": 136.46,
+      "customers": 50
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itapeva",
+      "orders": 53,
+      "revenue": 7300.21,
+      "avg_ticket": 119.68,
+      "customers": 53
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "santarem",
+      "orders": 44,
+      "revenue": 7272.64,
+      "avg_ticket": 154.74,
+      "customers": 44
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "sao miguel do oeste",
+      "orders": 40,
+      "revenue": 7241.38,
+      "avg_ticket": 150.86,
+      "customers": 40
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "concordia",
+      "orders": 50,
+      "revenue": 7240.18,
+      "avg_ticket": 113.13,
+      "customers": 50
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "itapema",
+      "orders": 44,
+      "revenue": 7233.42,
+      "avg_ticket": 150.7,
+      "customers": 44
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "osorio",
+      "orders": 35,
+      "revenue": 7225.75,
+      "avg_ticket": 176.24,
+      "customers": 35
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "cachoeira do sul",
+      "orders": 32,
+      "revenue": 7223.41,
+      "avg_ticket": 206.38,
+      "customers": 32
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "registro",
+      "orders": 50,
+      "revenue": 7186.38,
+      "avg_ticket": 143.73,
+      "customers": 50
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "vespasiano",
+      "orders": 45,
+      "revenue": 7108.71,
+      "avg_ticket": 145.08,
+      "customers": 45
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mococa",
+      "orders": 34,
+      "revenue": 7108.56,
+      "avg_ticket": 177.71,
+      "customers": 34
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "primavera do leste",
+      "orders": 28,
+      "revenue": 7092.91,
+      "avg_ticket": 228.8,
+      "customers": 28
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "caucaia",
+      "orders": 35,
+      "revenue": 7092.72,
+      "avg_ticket": 191.7,
+      "customers": 35
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "paulista",
+      "orders": 41,
+      "revenue": 7076.62,
+      "avg_ticket": 144.42,
+      "customers": 41
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "embu-guacu",
+      "orders": 46,
+      "revenue": 7062.82,
+      "avg_ticket": 123.91,
+      "customers": 46
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "guaxupe",
+      "orders": 37,
+      "revenue": 6967.0,
+      "avg_ticket": 169.93,
+      "customers": 37
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "rolandia",
+      "orders": 27,
+      "revenue": 6955.9,
+      "avg_ticket": 204.59,
+      "customers": 27
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "ijui",
+      "orders": 52,
+      "revenue": 6870.16,
+      "avg_ticket": 104.09,
+      "customers": 52
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "sapucaia do sul",
+      "orders": 40,
+      "revenue": 6868.66,
+      "avg_ticket": 140.18,
+      "customers": 40
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "artur nogueira",
+      "orders": 43,
+      "revenue": 6845.3,
+      "avg_ticket": 136.91,
+      "customers": 43
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ituiutaba",
+      "orders": 56,
+      "revenue": 6794.8,
+      "avg_ticket": 101.41,
+      "customers": 56
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "curvelo",
+      "orders": 44,
+      "revenue": 6734.37,
+      "avg_ticket": 134.69,
+      "customers": 44
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "lucas do rio verde",
+      "orders": 24,
+      "revenue": 6627.81,
+      "avg_ticket": 220.93,
+      "customers": 24
+    },
+    {
+      "state": "MA",
+      "region": "Nordeste",
+      "city": "balsas",
+      "orders": 17,
+      "revenue": 6607.74,
+      "avg_ticket": 330.39,
+      "customers": 17
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "umuarama",
+      "orders": 41,
+      "revenue": 6603.01,
+      "avg_ticket": 165.08,
+      "customers": 41
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "olimpia",
+      "orders": 38,
+      "revenue": 6600.43,
+      "avg_ticket": 160.99,
+      "customers": 38
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "vargem grande paulista",
+      "orders": 44,
+      "revenue": 6595.94,
+      "avg_ticket": 134.61,
+      "customers": 44
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "barra do pirai",
+      "orders": 54,
+      "revenue": 6593.9,
+      "avg_ticket": 119.89,
+      "customers": 54
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "santo angelo",
+      "orders": 46,
+      "revenue": 6578.63,
+      "avg_ticket": 117.48,
+      "customers": 46
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "itumbiara",
+      "orders": 36,
+      "revenue": 6570.69,
+      "avg_ticket": 142.84,
+      "customers": 36
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "alfenas",
+      "orders": 43,
+      "revenue": 6539.45,
+      "avg_ticket": 123.39,
+      "customers": 43
+    },
+    {
+      "state": "RN",
+      "region": "Nordeste",
+      "city": "mossoro",
+      "orders": 37,
+      "revenue": 6519.48,
+      "avg_ticket": 167.17,
+      "customers": 37
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "maracanau",
+      "orders": 35,
+      "revenue": 6504.71,
+      "avg_ticket": 158.65,
+      "customers": 35
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "taio",
+      "orders": 15,
+      "revenue": 6475.8,
+      "avg_ticket": 359.77,
+      "customers": 15
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "catalao",
+      "orders": 34,
+      "revenue": 6440.9,
+      "avg_ticket": 153.35,
+      "customers": 34
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "valparaiso de goias",
+      "orders": 37,
+      "revenue": 6424.51,
+      "avg_ticket": 152.96,
+      "customers": 37
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "arraial do cabo",
+      "orders": 29,
+      "revenue": 6409.31,
+      "avg_ticket": 164.34,
+      "customers": 29
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "altamira",
+      "orders": 25,
+      "revenue": 6399.84,
+      "avg_ticket": 237.03,
+      "customers": 25
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mirassol",
+      "orders": 29,
+      "revenue": 6383.33,
+      "avg_ticket": 205.91,
+      "customers": 29
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itupeva",
+      "orders": 44,
+      "revenue": 6323.22,
+      "avg_ticket": 103.66,
+      "customers": 44
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "araucaria",
+      "orders": 54,
+      "revenue": 6255.87,
+      "avg_ticket": 96.24,
+      "customers": 54
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "mongagua",
+      "orders": 42,
+      "revenue": 6232.17,
+      "avg_ticket": 135.48,
+      "customers": 42
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "caldas novas",
+      "orders": 36,
+      "revenue": 6204.57,
+      "avg_ticket": 147.73,
+      "customers": 36
+    },
+    {
+      "state": "TO",
+      "region": "Norte",
+      "city": "gurupi",
+      "orders": 24,
+      "revenue": 6192.18,
+      "avg_ticket": 229.34,
+      "customers": 24
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "batatais",
+      "orders": 28,
+      "revenue": 6158.21,
+      "avg_ticket": 198.65,
+      "customers": 28
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "adamantina",
+      "orders": 36,
+      "revenue": 6154.09,
+      "avg_ticket": 161.95,
+      "customers": 36
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "bebedouro",
+      "orders": 51,
+      "revenue": 6140.51,
+      "avg_ticket": 102.34,
+      "customers": 51
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "guaiba",
+      "orders": 31,
+      "revenue": 6139.13,
+      "avg_ticket": 165.92,
+      "customers": 31
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "formosa",
+      "orders": 34,
+      "revenue": 6124.12,
+      "avg_ticket": 157.03,
+      "customers": 34
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "sao bento do sul",
+      "orders": 45,
+      "revenue": 6105.45,
+      "avg_ticket": 129.9,
+      "customers": 45
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "santo antonio de padua",
+      "orders": 32,
+      "revenue": 6064.97,
+      "avg_ticket": 159.6,
+      "customers": 32
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "uniao da vitoria",
+      "orders": 29,
+      "revenue": 6037.75,
+      "avg_ticket": 128.46,
+      "customers": 29
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "arcos",
+      "orders": 25,
+      "revenue": 5989.36,
+      "avg_ticket": 213.91,
+      "customers": 25
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao jose do rio pardo",
+      "orders": 44,
+      "revenue": 5971.05,
+      "avg_ticket": 117.08,
+      "customers": 44
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "tucurui",
+      "orders": 17,
+      "revenue": 5931.75,
+      "avg_ticket": 296.59,
+      "customers": 17
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "campo novo do parecis",
+      "orders": 16,
+      "revenue": 5915.78,
+      "avg_ticket": 246.49,
+      "customers": 16
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "santa barbara",
+      "orders": 26,
+      "revenue": 5889.97,
+      "avg_ticket": 190.0,
+      "customers": 26
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "itabirito",
+      "orders": 32,
+      "revenue": 5886.35,
+      "avg_ticket": 178.37,
+      "customers": 32
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "pedro leopoldo",
+      "orders": 40,
+      "revenue": 5875.05,
+      "avg_ticket": 117.5,
+      "customers": 40
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "campo limpo paulista",
+      "orders": 48,
+      "revenue": 5841.24,
+      "avg_ticket": 114.53,
+      "customers": 48
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "mandaguari",
+      "orders": 18,
+      "revenue": 5829.06,
+      "avg_ticket": 242.88,
+      "customers": 18
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "guanambi",
+      "orders": 38,
+      "revenue": 5801.06,
+      "avg_ticket": 145.03,
+      "customers": 38
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "saquarema",
+      "orders": 47,
+      "revenue": 5788.49,
+      "avg_ticket": 113.5,
+      "customers": 47
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "jequie",
+      "orders": 36,
+      "revenue": 5766.87,
+      "avg_ticket": 160.19,
+      "customers": 36
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "sao pedro da aldeia",
+      "orders": 46,
+      "revenue": 5712.97,
+      "avg_ticket": 114.26,
+      "customers": 46
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "uruguaiana",
+      "orders": 48,
+      "revenue": 5712.6,
+      "avg_ticket": 103.87,
+      "customers": 48
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "rio do sul",
+      "orders": 35,
+      "revenue": 5695.13,
+      "avg_ticket": 132.44,
+      "customers": 35
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "cianorte",
+      "orders": 39,
+      "revenue": 5691.55,
+      "avg_ticket": 129.35,
+      "customers": 39
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "salinas",
+      "orders": 22,
+      "revenue": 5691.16,
+      "avg_ticket": 203.26,
+      "customers": 22
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "japeri",
+      "orders": 34,
+      "revenue": 5682.82,
+      "avg_ticket": 126.28,
+      "customers": 34
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "caceres",
+      "orders": 25,
+      "revenue": 5668.56,
+      "avg_ticket": 182.86,
+      "customers": 25
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "parauapebas",
+      "orders": 27,
+      "revenue": 5634.15,
+      "avg_ticket": 165.71,
+      "customers": 27
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "montenegro",
+      "orders": 32,
+      "revenue": 5632.51,
+      "avg_ticket": 165.66,
+      "customers": 32
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "capao da canoa",
+      "orders": 38,
+      "revenue": 5629.08,
+      "avg_ticket": 125.09,
+      "customers": 38
+    },
+    {
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "city": "corumba",
+      "orders": 28,
+      "revenue": 5627.08,
+      "avg_ticket": 165.5,
+      "customers": 28
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "armacao dos buzios",
+      "orders": 29,
+      "revenue": 5612.87,
+      "avg_ticket": 187.1,
+      "customers": 29
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "luziania",
+      "orders": 33,
+      "revenue": 5608.51,
+      "avg_ticket": 155.79,
+      "customers": 33
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "santo antonio da patrulha",
+      "orders": 17,
+      "revenue": 5603.12,
+      "avg_ticket": 311.28,
+      "customers": 17
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "louveira",
+      "orders": 44,
+      "revenue": 5596.56,
+      "avg_ticket": 121.66,
+      "customers": 44
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "bom despacho",
+      "orders": 39,
+      "revenue": 5554.6,
+      "avg_ticket": 129.18,
+      "customers": 39
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "penapolis",
+      "orders": 37,
+      "revenue": 5549.26,
+      "avg_ticket": 115.61,
+      "customers": 37
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "sao sebastiao do paraiso",
+      "orders": 36,
+      "revenue": 5509.71,
+      "avg_ticket": 148.91,
+      "customers": 36
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "tres coracoes",
+      "orders": 43,
+      "revenue": 5476.22,
+      "avg_ticket": 105.31,
+      "customers": 43
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "cacador",
+      "orders": 40,
+      "revenue": 5469.62,
+      "avg_ticket": 130.23,
+      "customers": 40
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "tremembe",
+      "orders": 38,
+      "revenue": 5462.7,
+      "avg_ticket": 136.57,
+      "customers": 38
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "telemaco borba",
+      "orders": 35,
+      "revenue": 5458.21,
+      "avg_ticket": 147.52,
+      "customers": 35
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "juina",
+      "orders": 17,
+      "revenue": 5417.13,
+      "avg_ticket": 300.95,
+      "customers": 17
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "santo antonio de posse",
+      "orders": 20,
+      "revenue": 5393.22,
+      "avg_ticket": 269.66,
+      "customers": 20
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "garanhuns",
+      "orders": 31,
+      "revenue": 5368.34,
+      "avg_ticket": 145.09,
+      "customers": 31
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "piraju",
+      "orders": 19,
+      "revenue": 5365.75,
+      "avg_ticket": 214.63,
+      "customers": 19
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "capivari",
+      "orders": 35,
+      "revenue": 5363.37,
+      "avg_ticket": 153.24,
+      "customers": 35
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "vassouras",
+      "orders": 37,
+      "revenue": 5336.56,
+      "avg_ticket": 116.01,
+      "customers": 37
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "sabara",
+      "orders": 42,
+      "revenue": 5334.36,
+      "avg_ticket": 121.24,
+      "customers": 42
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "alegrete",
+      "orders": 36,
+      "revenue": 5296.24,
+      "avg_ticket": 132.41,
+      "customers": 36
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "canoinhas",
+      "orders": 27,
+      "revenue": 5291.02,
+      "avg_ticket": 188.97,
+      "customers": 27
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ouro branco",
+      "orders": 41,
+      "revenue": 5283.79,
+      "avg_ticket": 117.42,
+      "customers": 41
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "campo bom",
+      "orders": 36,
+      "revenue": 5283.35,
+      "avg_ticket": 125.79,
+      "customers": 36
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "cataguases",
+      "orders": 33,
+      "revenue": 5273.52,
+      "avg_ticket": 146.49,
+      "customers": 33
+    },
+    {
+      "state": "PI",
+      "region": "Nordeste",
+      "city": "parnaiba",
+      "orders": 23,
+      "revenue": 5261.51,
+      "avg_ticket": 202.37,
+      "customers": 23
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "seropedica",
+      "orders": 33,
+      "revenue": 5256.35,
+      "avg_ticket": 128.2,
+      "customers": 33
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "extrema",
+      "orders": 40,
+      "revenue": 5251.99,
+      "avg_ticket": 122.14,
+      "customers": 40
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "taquaritinga",
+      "orders": 33,
+      "revenue": 5237.07,
+      "avg_ticket": 141.54,
+      "customers": 33
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "joacaba",
+      "orders": 26,
+      "revenue": 5233.09,
+      "avg_ticket": 193.82,
+      "customers": 26
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "simoes filho",
+      "orders": 21,
+      "revenue": 5223.07,
+      "avg_ticket": 208.92,
+      "customers": 21
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "mariana",
+      "orders": 33,
+      "revenue": 5212.95,
+      "avg_ticket": 153.32,
+      "customers": 33
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "fazenda rio grande",
+      "orders": 29,
+      "revenue": 5204.96,
+      "avg_ticket": 173.5,
+      "customers": 29
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "carangola",
+      "orders": 27,
+      "revenue": 5198.49,
+      "avg_ticket": 162.45,
+      "customers": 27
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "passos",
+      "orders": 43,
+      "revenue": 5189.81,
+      "avg_ticket": 112.82,
+      "customers": 43
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "dracena",
+      "orders": 28,
+      "revenue": 5186.39,
+      "avg_ticket": 136.48,
+      "customers": 28
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "nova odessa",
+      "orders": 38,
+      "revenue": 5162.07,
+      "avg_ticket": 114.71,
+      "customers": 38
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "santo antonio de jesus",
+      "orders": 30,
+      "revenue": 5146.04,
+      "avg_ticket": 155.94,
+      "customers": 30
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "aracruz",
+      "orders": 41,
+      "revenue": 5102.98,
+      "avg_ticket": 121.5,
+      "customers": 41
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "monte mor",
+      "orders": 40,
+      "revenue": 5074.09,
+      "avg_ticket": 120.81,
+      "customers": 40
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "almirante tamandare",
+      "orders": 35,
+      "revenue": 5041.83,
+      "avg_ticket": 132.68,
+      "customers": 35
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "formiga",
+      "orders": 32,
+      "revenue": 5033.34,
+      "avg_ticket": 148.04,
+      "customers": 32
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "rio bonito",
+      "orders": 28,
+      "revenue": 5013.79,
+      "avg_ticket": 167.13,
+      "customers": 28
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "sao lourenco",
+      "orders": 34,
+      "revenue": 4988.96,
+      "avg_ticket": 127.92,
+      "customers": 34
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "promissao",
+      "orders": 32,
+      "revenue": 4980.68,
+      "avg_ticket": 155.65,
+      "customers": 32
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "coronel fabriciano",
+      "orders": 41,
+      "revenue": 4976.48,
+      "avg_ticket": 115.73,
+      "customers": 41
+    },
+    {
+      "state": "RO",
+      "region": "Norte",
+      "city": "ariquemes",
+      "orders": 13,
+      "revenue": 4969.64,
+      "avg_ticket": 236.65,
+      "customers": 13
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "taquara",
+      "orders": 21,
+      "revenue": 4954.91,
+      "avg_ticket": 225.22,
+      "customers": 21
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao joaquim da barra",
+      "orders": 34,
+      "revenue": 4952.04,
+      "avg_ticket": 120.78,
+      "customers": 34
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "barra do garcas",
+      "orders": 25,
+      "revenue": 4924.3,
+      "avg_ticket": 140.69,
+      "customers": 25
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "bom jesus do galho",
+      "orders": 4,
+      "revenue": 4923.81,
+      "avg_ticket": 1230.95,
+      "customers": 4
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "santana do livramento",
+      "orders": 20,
+      "revenue": 4911.3,
+      "avg_ticket": 169.36,
+      "customers": 20
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "xanxere",
+      "orders": 29,
+      "revenue": 4906.49,
+      "avg_ticket": 140.19,
+      "customers": 29
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "tiete",
+      "orders": 37,
+      "revenue": 4871.73,
+      "avg_ticket": 105.91,
+      "customers": 37
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "tangara da serra",
+      "orders": 24,
+      "revenue": 4870.22,
+      "avg_ticket": 202.93,
+      "customers": 24
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "biguacu",
+      "orders": 25,
+      "revenue": 4870.12,
+      "avg_ticket": 202.92,
+      "customers": 25
+    },
+    {
+      "state": "PB",
+      "region": "Nordeste",
+      "city": "patos",
+      "orders": 16,
+      "revenue": 4795.28,
+      "avg_ticket": 282.08,
+      "customers": 16
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "camaragibe",
+      "orders": 35,
+      "revenue": 4762.9,
+      "avg_ticket": 132.3,
+      "customers": 35
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "campo largo",
+      "orders": 37,
+      "revenue": 4725.21,
+      "avg_ticket": 109.89,
+      "customers": 37
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "pereira barreto",
+      "orders": 19,
+      "revenue": 4723.13,
+      "avg_ticket": 248.59,
+      "customers": 19
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "santa rita do sapucai",
+      "orders": 35,
+      "revenue": 4687.13,
+      "avg_ticket": 123.35,
+      "customers": 35
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "barra bonita",
+      "orders": 29,
+      "revenue": 4682.95,
+      "avg_ticket": 146.34,
+      "customers": 29
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "abaetetuba",
+      "orders": 11,
+      "revenue": 4672.27,
+      "avg_ticket": 333.73,
+      "customers": 11
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "santa fe do sul",
+      "orders": 35,
+      "revenue": 4668.63,
+      "avg_ticket": 133.39,
+      "customers": 35
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "maraba",
+      "orders": 22,
+      "revenue": 4661.78,
+      "avg_ticket": 211.9,
+      "customers": 22
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "carmo do paranaiba",
+      "orders": 16,
+      "revenue": 4652.95,
+      "avg_ticket": 258.5,
+      "customers": 16
+    },
+    {
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "city": "ponta pora",
+      "orders": 18,
+      "revenue": 4652.16,
+      "avg_ticket": 202.27,
+      "customers": 18
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "russas",
+      "orders": 9,
+      "revenue": 4622.34,
+      "avg_ticket": 420.21,
+      "customers": 9
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "valenca",
+      "orders": 28,
+      "revenue": 4610.21,
+      "avg_ticket": 153.67,
+      "customers": 28
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "andradas",
+      "orders": 12,
+      "revenue": 4595.97,
+      "avg_ticket": 328.28,
+      "customers": 12
+    },
+    {
+      "state": "PI",
+      "region": "Nordeste",
+      "city": "picos",
+      "orders": 19,
+      "revenue": 4593.66,
+      "avg_ticket": 229.68,
+      "customers": 19
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "cambe",
+      "orders": 27,
+      "revenue": 4559.06,
+      "avg_ticket": 151.97,
+      "customers": 27
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "orlandia",
+      "orders": 29,
+      "revenue": 4552.4,
+      "avg_ticket": 126.46,
+      "customers": 29
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "santa vitoria",
+      "orders": 17,
+      "revenue": 4546.18,
+      "avg_ticket": 267.42,
+      "customers": 17
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "imbituba",
+      "orders": 34,
+      "revenue": 4540.26,
+      "avg_ticket": 126.12,
+      "customers": 34
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itarare",
+      "orders": 29,
+      "revenue": 4520.99,
+      "avg_ticket": 115.92,
+      "customers": 29
+    },
+    {
+      "state": "PA",
+      "region": "Norte",
+      "city": "castanhal",
+      "orders": 22,
+      "revenue": 4500.22,
+      "avg_ticket": 180.01,
+      "customers": 22
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "pacatuba",
+      "orders": 5,
+      "revenue": 4469.86,
+      "avg_ticket": 893.97,
+      "customers": 5
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "timbo",
+      "orders": 20,
+      "revenue": 4468.12,
+      "avg_ticket": 203.1,
+      "customers": 20
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "piumhii",
+      "orders": 28,
+      "revenue": 4454.11,
+      "avg_ticket": 148.47,
+      "customers": 28
+    },
+    {
+      "state": "RO",
+      "region": "Norte",
+      "city": "ji-parana",
+      "orders": 17,
+      "revenue": 4435.13,
+      "avg_ticket": 233.43,
+      "customers": 17
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "guaira",
+      "orders": 36,
+      "revenue": 4423.03,
+      "avg_ticket": 100.52,
+      "customers": 36
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "miguel pereira",
+      "orders": 28,
+      "revenue": 4409.54,
+      "avg_ticket": 137.8,
+      "customers": 28
+    },
+    {
+      "state": "PE",
+      "region": "Nordeste",
+      "city": "trindade",
+      "orders": 4,
+      "revenue": 4406.2,
+      "avg_ticket": 1101.55,
+      "customers": 4
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "sapiranga",
+      "orders": 26,
+      "revenue": 4404.82,
+      "avg_ticket": 146.83,
+      "customers": 26
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ituverava",
+      "orders": 30,
+      "revenue": 4372.43,
+      "avg_ticket": 128.6,
+      "customers": 30
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "monte alegre do sul",
+      "orders": 6,
+      "revenue": 4360.38,
+      "avg_ticket": 622.91,
+      "customers": 6
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "castro",
+      "orders": 22,
+      "revenue": 4347.65,
+      "avg_ticket": 144.92,
+      "customers": 22
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "marechal candido rondon",
+      "orders": 31,
+      "revenue": 4326.85,
+      "avg_ticket": 127.26,
+      "customers": 31
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "guacui",
+      "orders": 16,
+      "revenue": 4311.75,
+      "avg_ticket": 239.54,
+      "customers": 16
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "presidente venceslau",
+      "orders": 26,
+      "revenue": 4298.77,
+      "avg_ticket": 126.43,
+      "customers": 26
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "alvares machado",
+      "orders": 8,
+      "revenue": 4227.42,
+      "avg_ticket": 528.43,
+      "customers": 8
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "mineiros",
+      "orders": 26,
+      "revenue": 4219.64,
+      "avg_ticket": 140.65,
+      "customers": 26
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "teixeira de freitas",
+      "orders": 29,
+      "revenue": 4218.39,
+      "avg_ticket": 140.61,
+      "customers": 29
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "aparecida",
+      "orders": 25,
+      "revenue": 4208.91,
+      "avg_ticket": 168.36,
+      "customers": 25
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "iguatu",
+      "orders": 14,
+      "revenue": 4202.5,
+      "avg_ticket": 247.21,
+      "customers": 14
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "cicero dantas",
+      "orders": 10,
+      "revenue": 4156.38,
+      "avg_ticket": 180.71,
+      "customers": 10
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "tijucas",
+      "orders": 30,
+      "revenue": 4144.17,
+      "avg_ticket": 138.14,
+      "customers": 30
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "frutal",
+      "orders": 26,
+      "revenue": 4116.67,
+      "avg_ticket": 137.22,
+      "customers": 26
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ilhabela",
+      "orders": 46,
+      "revenue": 4112.15,
+      "avg_ticket": 82.24,
+      "customers": 46
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "martinopolis",
+      "orders": 8,
+      "revenue": 4084.11,
+      "avg_ticket": 408.41,
+      "customers": 8
+    },
+    {
+      "state": "PB",
+      "region": "Nordeste",
+      "city": "catole do rocha",
+      "orders": 6,
+      "revenue": 4066.69,
+      "avg_ticket": 580.96,
+      "customers": 6
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "panambi",
+      "orders": 17,
+      "revenue": 4059.15,
+      "avg_ticket": 213.64,
+      "customers": 17
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cerqueira cesar",
+      "orders": 18,
+      "revenue": 4059.12,
+      "avg_ticket": 193.29,
+      "customers": 18
+    },
+    {
+      "state": "BA",
+      "region": "Nordeste",
+      "city": "campo formoso",
+      "orders": 10,
+      "revenue": 4054.34,
+      "avg_ticket": 368.58,
+      "customers": 10
+    },
+    {
+      "state": "SC",
+      "region": "Sul",
+      "city": "indaial",
+      "orders": 26,
+      "revenue": 4052.06,
+      "avg_ticket": 139.73,
+      "customers": 26
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "januaria",
+      "orders": 22,
+      "revenue": 4050.95,
+      "avg_ticket": 155.81,
+      "customers": 22
+    },
+    {
+      "state": "PR",
+      "region": "Sul",
+      "city": "laranjeiras do sul",
+      "orders": 20,
+      "revenue": 4039.17,
+      "avg_ticket": 175.62,
+      "customers": 20
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "itapolis",
+      "orders": 28,
+      "revenue": 4017.5,
+      "avg_ticket": 121.74,
+      "customers": 28
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "bom jesus do itabapoana",
+      "orders": 21,
+      "revenue": 4011.27,
+      "avg_ticket": 160.45,
+      "customers": 21
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "ibiuna",
+      "orders": 31,
+      "revenue": 4009.93,
+      "avg_ticket": 111.39,
+      "customers": 31
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "sorriso",
+      "orders": 20,
+      "revenue": 4009.03,
+      "avg_ticket": 160.36,
+      "customers": 20
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "sao luiz gonzaga",
+      "orders": 15,
+      "revenue": 4008.72,
+      "avg_ticket": 235.81,
+      "customers": 15
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "trindade",
+      "orders": 24,
+      "revenue": 4007.41,
+      "avg_ticket": 154.13,
+      "customers": 24
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "campos do jordao",
+      "orders": 26,
+      "revenue": 3997.02,
+      "avg_ticket": 148.04,
+      "customers": 26
+    },
+    {
+      "state": "RS",
+      "region": "Sul",
+      "city": "guapore",
+      "orders": 18,
+      "revenue": 3987.06,
+      "avg_ticket": 142.4,
+      "customers": 18
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "posse",
+      "orders": 17,
+      "revenue": 3986.72,
+      "avg_ticket": 221.48,
+      "customers": 17
+    },
+    {
+      "state": "RJ",
+      "region": "Sudeste",
+      "city": "casimiro de abreu",
+      "orders": 20,
+      "revenue": 3963.31,
+      "avg_ticket": 180.15,
+      "customers": 20
+    },
+    {
+      "state": "MT",
+      "region": "Centro-Oeste",
+      "city": "alta floresta",
+      "orders": 12,
+      "revenue": 3951.08,
+      "avg_ticket": 263.41,
+      "customers": 12
+    },
+    {
+      "state": "ES",
+      "region": "Sudeste",
+      "city": "viana",
+      "orders": 21,
+      "revenue": 3937.27,
+      "avg_ticket": 157.49,
+      "customers": 21
+    },
+    {
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "city": "pires do rio",
+      "orders": 12,
+      "revenue": 3930.03,
+      "avg_ticket": 231.18,
+      "customers": 12
+    },
+    {
+      "state": "SE",
+      "region": "Nordeste",
+      "city": "itabaiana",
+      "orders": 16,
+      "revenue": 3929.66,
+      "avg_ticket": 196.48,
+      "customers": 16
+    },
+    {
+      "state": "MG",
+      "region": "Sudeste",
+      "city": "ipanema",
+      "orders": 7,
+      "revenue": 3916.27,
+      "avg_ticket": 435.14,
+      "customers": 7
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "sao pedro",
+      "orders": 12,
+      "revenue": 3903.33,
+      "avg_ticket": 278.81,
+      "customers": 12
+    },
+    {
+      "state": "CE",
+      "region": "Nordeste",
+      "city": "crato",
+      "orders": 19,
+      "revenue": 3895.83,
+      "avg_ticket": 194.79,
+      "customers": 19
+    },
+    {
+      "state": "MA",
+      "region": "Nordeste",
+      "city": "bacabal",
+      "orders": 11,
+      "revenue": 3883.5,
+      "avg_ticket": 277.39,
+      "customers": 11
+    },
+    {
+      "state": "SP",
+      "region": "Sudeste",
+      "city": "cerquilho",
+      "orders": 30,
+      "revenue": 3861.71,
+      "avg_ticket": 110.33,
+      "customers": 30
+    }
+  ],
+  "categories": [
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "bed_bath_table",
+      "orders": 4416,
+      "quantity": 5235,
+      "revenue": 556295.03,
+      "avg_ticket": 106.26
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "health_beauty",
+      "orders": 3789,
+      "quantity": 4204,
+      "revenue": 519646.8,
+      "avg_ticket": 123.61
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "watches_gifts",
+      "orders": 2135,
+      "quantity": 2281,
+      "revenue": 462729.65,
+      "avg_ticket": 202.86
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "sports_leisure",
+      "orders": 3296,
+      "quantity": 3667,
+      "revenue": 441069.62,
+      "avg_ticket": 120.28
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "computers_accessories",
+      "orders": 2679,
+      "quantity": 3170,
+      "revenue": 396872.47,
+      "avg_ticket": 125.2
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "furniture_decor",
+      "orders": 2724,
+      "quantity": 3531,
+      "revenue": 343807.4,
+      "avg_ticket": 97.37
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "housewares",
+      "orders": 2781,
+      "quantity": 3265,
+      "revenue": 330335.31,
+      "avg_ticket": 101.17
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "auto",
+      "orders": 1615,
+      "quantity": 1747,
+      "revenue": 240694.35,
+      "avg_ticket": 137.78
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "cool_stuff",
+      "orders": 1314,
+      "quantity": 1364,
+      "revenue": 235562.94,
+      "avg_ticket": 172.7
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "toys",
+      "orders": 1612,
+      "quantity": 1712,
+      "revenue": 210953.86,
+      "avg_ticket": 123.22
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "watches_gifts",
+      "orders": 817,
+      "quantity": 874,
+      "revenue": 199245.11,
+      "avg_ticket": 227.97
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "perfumery",
+      "orders": 1365,
+      "quantity": 1477,
+      "revenue": 185120.09,
+      "avg_ticket": 125.34
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "garden_tools",
+      "orders": 1267,
+      "quantity": 1559,
+      "revenue": 180414.84,
+      "avg_ticket": 115.72
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "bed_bath_table",
+      "orders": 1393,
+      "quantity": 1644,
+      "revenue": 180184.05,
+      "avg_ticket": 109.6
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "health_beauty",
+      "orders": 1011,
+      "quantity": 1086,
+      "revenue": 178612.1,
+      "avg_ticket": 164.47
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "baby",
+      "orders": 1184,
+      "quantity": 1276,
+      "revenue": 177666.06,
+      "avg_ticket": 139.24
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "health_beauty",
+      "orders": 974,
+      "quantity": 1064,
+      "revenue": 164639.54,
+      "avg_ticket": 154.74
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "bed_bath_table",
+      "orders": 1129,
+      "quantity": 1331,
+      "revenue": 157524.33,
+      "avg_ticket": 118.35
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "sports_leisure",
+      "orders": 925,
+      "quantity": 1041,
+      "revenue": 146198.65,
+      "avg_ticket": 140.44
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "computers_accessories",
+      "orders": 859,
+      "quantity": 1002,
+      "revenue": 141591.83,
+      "avg_ticket": 141.31
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "watches_gifts",
+      "orders": 611,
+      "quantity": 637,
+      "revenue": 134650.91,
+      "avg_ticket": 211.38
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "sports_leisure",
+      "orders": 867,
+      "quantity": 966,
+      "revenue": 133195.89,
+      "avg_ticket": 137.88
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "computers_accessories",
+      "orders": 877,
+      "quantity": 1000,
+      "revenue": 129424.86,
+      "avg_ticket": 129.42
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "office_furniture",
+      "orders": 510,
+      "quantity": 662,
+      "revenue": 126163.71,
+      "avg_ticket": 190.58
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "furniture_decor",
+      "orders": 858,
+      "quantity": 1090,
+      "revenue": 122162.59,
+      "avg_ticket": 112.08
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "telephony",
+      "orders": 1521,
+      "quantity": 1646,
+      "revenue": 121368.16,
+      "avg_ticket": 73.74
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "stationery",
+      "orders": 982,
+      "quantity": 1064,
+      "revenue": 105786.61,
+      "avg_ticket": 99.42
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "pet_shop",
+      "orders": 771,
+      "quantity": 898,
+      "revenue": 104259.36,
+      "avg_ticket": 116.1
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "furniture_decor",
+      "orders": 727,
+      "quantity": 949,
+      "revenue": 99065.33,
+      "avg_ticket": 104.39
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "housewares",
+      "orders": 746,
+      "quantity": 877,
+      "revenue": 97475.41,
+      "avg_ticket": 111.15
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "housewares",
+      "orders": 702,
+      "quantity": 835,
+      "revenue": 96592.32,
+      "avg_ticket": 115.68
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "cool_stuff",
+      "orders": 503,
+      "quantity": 523,
+      "revenue": 95573.84,
+      "avg_ticket": 182.74
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "garden_tools",
+      "orders": 550,
+      "quantity": 656,
+      "revenue": 89558.86,
+      "avg_ticket": 136.52
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "toys",
+      "orders": 552,
+      "quantity": 585,
+      "revenue": 84533.13,
+      "avg_ticket": 144.5
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "auto",
+      "orders": 471,
+      "quantity": 513,
+      "revenue": 84249.35,
+      "avg_ticket": 164.23
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "cool_stuff",
+      "orders": 434,
+      "quantity": 459,
+      "revenue": 82950.66,
+      "avg_ticket": 180.72
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "small_appliances",
+      "orders": 281,
+      "quantity": 307,
+      "revenue": 77760.53,
+      "avg_ticket": 253.29
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "Outros",
+      "orders": 589,
+      "quantity": 655,
+      "revenue": 75879.73,
+      "avg_ticket": 115.85
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "auto",
+      "orders": 413,
+      "quantity": 442,
+      "revenue": 75819.67,
+      "avg_ticket": 171.54
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "musical_instruments",
+      "orders": 253,
+      "quantity": 269,
+      "revenue": 74917.99,
+      "avg_ticket": 278.51
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "garden_tools",
+      "orders": 488,
+      "quantity": 608,
+      "revenue": 73535.42,
+      "avg_ticket": 120.95
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "bed_bath_table",
+      "orders": 540,
+      "quantity": 614,
+      "revenue": 72713.5,
+      "avg_ticket": 118.43
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "consoles_games",
+      "orders": 462,
+      "quantity": 496,
+      "revenue": 70658.49,
+      "avg_ticket": 142.46
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "toys",
+      "orders": 458,
+      "quantity": 494,
+      "revenue": 68634.0,
+      "avg_ticket": 138.94
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "construction_tools_construction",
+      "orders": 337,
+      "quantity": 428,
+      "revenue": 67873.69,
+      "avg_ticket": 158.58
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "sports_leisure",
+      "orders": 428,
+      "quantity": 486,
+      "revenue": 67838.72,
+      "avg_ticket": 139.59
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "furniture_decor",
+      "orders": 444,
+      "quantity": 561,
+      "revenue": 67649.89,
+      "avg_ticket": 120.59
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "luggage_accessories",
+      "orders": 420,
+      "quantity": 455,
+      "revenue": 67402.36,
+      "avg_ticket": 148.14
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "fashion_bags_accessories",
+      "orders": 780,
+      "quantity": 861,
+      "revenue": 66977.31,
+      "avg_ticket": 77.79
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "watches_gifts",
+      "orders": 274,
+      "quantity": 307,
+      "revenue": 65196.12,
+      "avg_ticket": 212.37
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "electronics",
+      "orders": 938,
+      "quantity": 1005,
+      "revenue": 64787.98,
+      "avg_ticket": 64.47
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "computers",
+      "orders": 50,
+      "quantity": 59,
+      "revenue": 64371.71,
+      "avg_ticket": 1091.05
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "sports_leisure",
+      "orders": 421,
+      "quantity": 475,
+      "revenue": 63442.62,
+      "avg_ticket": 133.56
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "health_beauty",
+      "orders": 381,
+      "quantity": 425,
+      "revenue": 62738.29,
+      "avg_ticket": 147.62
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "computers_accessories",
+      "orders": 390,
+      "quantity": 485,
+      "revenue": 62292.1,
+      "avg_ticket": 128.44
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "furniture_decor",
+      "orders": 397,
+      "quantity": 520,
+      "revenue": 61045.52,
+      "avg_ticket": 117.4
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "perfumery",
+      "orders": 415,
+      "quantity": 451,
+      "revenue": 61006.48,
+      "avg_ticket": 135.27
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "health_beauty",
+      "orders": 396,
+      "quantity": 436,
+      "revenue": 60372.72,
+      "avg_ticket": 138.47
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "health_beauty",
+      "orders": 329,
+      "quantity": 350,
+      "revenue": 60254.07,
+      "avg_ticket": 172.15
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "office_furniture",
+      "orders": 217,
+      "quantity": 306,
+      "revenue": 59776.58,
+      "avg_ticket": 195.35
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "baby",
+      "orders": 345,
+      "quantity": 372,
+      "revenue": 56562.08,
+      "avg_ticket": 152.05
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "perfumery",
+      "orders": 379,
+      "quantity": 408,
+      "revenue": 55492.05,
+      "avg_ticket": 136.01
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "bed_bath_table",
+      "orders": 402,
+      "quantity": 468,
+      "revenue": 55134.4,
+      "avg_ticket": 117.81
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "watches_gifts",
+      "orders": 222,
+      "quantity": 233,
+      "revenue": 53718.96,
+      "avg_ticket": 230.55
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "cool_stuff",
+      "orders": 255,
+      "quantity": 262,
+      "revenue": 52623.29,
+      "avg_ticket": 200.85
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "watches_gifts",
+      "orders": 227,
+      "quantity": 233,
+      "revenue": 52150.82,
+      "avg_ticket": 223.82
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "sports_leisure",
+      "orders": 315,
+      "quantity": 363,
+      "revenue": 51488.3,
+      "avg_ticket": 141.84
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "computers_accessories",
+      "orders": 338,
+      "quantity": 389,
+      "revenue": 51088.19,
+      "avg_ticket": 131.33
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "baby",
+      "orders": 345,
+      "quantity": 359,
+      "revenue": 50798.81,
+      "avg_ticket": 141.5
+    },
+    {
+      "region": "Nordeste",
+      "state": "PE",
+      "category": "health_beauty",
+      "orders": 226,
+      "quantity": 240,
+      "revenue": 49926.02,
+      "avg_ticket": 208.03
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "housewares",
+      "orders": 350,
+      "quantity": 434,
+      "revenue": 48844.97,
+      "avg_ticket": 112.55
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "sports_leisure",
+      "orders": 257,
+      "quantity": 293,
+      "revenue": 46281.69,
+      "avg_ticket": 157.96
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "health_beauty",
+      "orders": 287,
+      "quantity": 309,
+      "revenue": 46063.88,
+      "avg_ticket": 149.07
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "telephony",
+      "orders": 407,
+      "quantity": 438,
+      "revenue": 45619.0,
+      "avg_ticket": 104.15
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "computers_accessories",
+      "orders": 267,
+      "quantity": 320,
+      "revenue": 43978.97,
+      "avg_ticket": 137.43
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "garden_tools",
+      "orders": 232,
+      "quantity": 290,
+      "revenue": 43531.45,
+      "avg_ticket": 150.11
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "telephony",
+      "orders": 460,
+      "quantity": 484,
+      "revenue": 42960.55,
+      "avg_ticket": 88.76
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "cool_stuff",
+      "orders": 203,
+      "quantity": 215,
+      "revenue": 42057.56,
+      "avg_ticket": 195.62
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "furniture_decor",
+      "orders": 276,
+      "quantity": 354,
+      "revenue": 40381.4,
+      "avg_ticket": 114.07
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "stationery",
+      "orders": 305,
+      "quantity": 331,
+      "revenue": 40074.14,
+      "avg_ticket": 121.07
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "computers_accessories",
+      "orders": 222,
+      "quantity": 259,
+      "revenue": 39630.4,
+      "avg_ticket": 153.01
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "home_appliances",
+      "orders": 345,
+      "quantity": 347,
+      "revenue": 38730.19,
+      "avg_ticket": 111.61
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "housewares",
+      "orders": 283,
+      "quantity": 337,
+      "revenue": 38695.62,
+      "avg_ticket": 114.82
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "home_construction",
+      "orders": 204,
+      "quantity": 268,
+      "revenue": 38369.4,
+      "avg_ticket": 143.17
+    },
+    {
+      "region": "Nordeste",
+      "state": "CE",
+      "category": "health_beauty",
+      "orders": 156,
+      "quantity": 167,
+      "revenue": 38079.64,
+      "avg_ticket": 228.02
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "bed_bath_table",
+      "orders": 272,
+      "quantity": 330,
+      "revenue": 37693.33,
+      "avg_ticket": 114.22
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "pet_shop",
+      "orders": 222,
+      "quantity": 250,
+      "revenue": 37347.84,
+      "avg_ticket": 149.39
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "home_appliances_2",
+      "orders": 88,
+      "quantity": 89,
+      "revenue": 36501.19,
+      "avg_ticket": 410.13
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "watches_gifts",
+      "orders": 164,
+      "quantity": 185,
+      "revenue": 36406.57,
+      "avg_ticket": 196.79
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "watches_gifts",
+      "orders": 143,
+      "quantity": 147,
+      "revenue": 36031.5,
+      "avg_ticket": 245.11
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "office_furniture",
+      "orders": 134,
+      "quantity": 167,
+      "revenue": 35853.82,
+      "avg_ticket": 214.69
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "baby",
+      "orders": 201,
+      "quantity": 210,
+      "revenue": 35703.91,
+      "avg_ticket": 170.02
+    },
+    {
+      "region": "Nordeste",
+      "state": "PE",
+      "category": "watches_gifts",
+      "orders": 147,
+      "quantity": 165,
+      "revenue": 35605.38,
+      "avg_ticket": 215.79
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "watches_gifts",
+      "orders": 143,
+      "quantity": 148,
+      "revenue": 35589.67,
+      "avg_ticket": 240.47
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "health_beauty",
+      "orders": 223,
+      "quantity": 246,
+      "revenue": 34567.72,
+      "avg_ticket": 140.52
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "electronics",
+      "orders": 400,
+      "quantity": 437,
+      "revenue": 34427.21,
+      "avg_ticket": 78.78
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "auto",
+      "orders": 148,
+      "quantity": 158,
+      "revenue": 34247.82,
+      "avg_ticket": 216.76
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "auto",
+      "orders": 209,
+      "quantity": 234,
+      "revenue": 33895.47,
+      "avg_ticket": 144.85
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "toys",
+      "orders": 203,
+      "quantity": 212,
+      "revenue": 33597.21,
+      "avg_ticket": 158.48
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "health_beauty",
+      "orders": 208,
+      "quantity": 229,
+      "revenue": 33304.29,
+      "avg_ticket": 145.43
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "housewares",
+      "orders": 224,
+      "quantity": 264,
+      "revenue": 33272.3,
+      "avg_ticket": 126.03
+    },
+    {
+      "region": "Nordeste",
+      "state": "CE",
+      "category": "watches_gifts",
+      "orders": 129,
+      "quantity": 136,
+      "revenue": 32819.0,
+      "avg_ticket": 241.32
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "bed_bath_table",
+      "orders": 223,
+      "quantity": 263,
+      "revenue": 32286.04,
+      "avg_ticket": 122.76
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "auto",
+      "orders": 164,
+      "quantity": 182,
+      "revenue": 32101.32,
+      "avg_ticket": 176.38
+    },
+    {
+      "region": "Sudeste",
+      "state": "ES",
+      "category": "watches_gifts",
+      "orders": 145,
+      "quantity": 152,
+      "revenue": 32094.41,
+      "avg_ticket": 211.15
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "small_appliances",
+      "orders": 85,
+      "quantity": 88,
+      "revenue": 31901.81,
+      "avg_ticket": 362.52
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "cool_stuff",
+      "orders": 148,
+      "quantity": 159,
+      "revenue": 31860.28,
+      "avg_ticket": 200.38
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "auto",
+      "orders": 176,
+      "quantity": 188,
+      "revenue": 30825.0,
+      "avg_ticket": 163.96
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "furniture_decor",
+      "orders": 202,
+      "quantity": 252,
+      "revenue": 30697.92,
+      "avg_ticket": 121.82
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "home_confort",
+      "orders": 184,
+      "quantity": 204,
+      "revenue": 30621.22,
+      "avg_ticket": 150.1
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "home_appliances_2",
+      "orders": 45,
+      "quantity": 45,
+      "revenue": 30408.73,
+      "avg_ticket": 675.75
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "pet_shop",
+      "orders": 199,
+      "quantity": 218,
+      "revenue": 30078.1,
+      "avg_ticket": 137.97
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "stationery",
+      "orders": 243,
+      "quantity": 273,
+      "revenue": 29866.12,
+      "avg_ticket": 109.4
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "garden_tools",
+      "orders": 145,
+      "quantity": 178,
+      "revenue": 29825.34,
+      "avg_ticket": 167.56
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "musical_instruments",
+      "orders": 71,
+      "quantity": 80,
+      "revenue": 29349.08,
+      "avg_ticket": 366.86
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "kitchen_dining_laundry_garden_furniture",
+      "orders": 124,
+      "quantity": 143,
+      "revenue": 29150.65,
+      "avg_ticket": 203.85
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "furniture_living_room",
+      "orders": 161,
+      "quantity": 202,
+      "revenue": 28919.75,
+      "avg_ticket": 143.17
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "computers_accessories",
+      "orders": 136,
+      "quantity": 163,
+      "revenue": 28413.11,
+      "avg_ticket": 174.31
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "toys",
+      "orders": 201,
+      "quantity": 205,
+      "revenue": 28159.67,
+      "avg_ticket": 137.36
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "garden_tools",
+      "orders": 145,
+      "quantity": 183,
+      "revenue": 27963.5,
+      "avg_ticket": 152.81
+    },
+    {
+      "region": "Norte",
+      "state": "PA",
+      "category": "health_beauty",
+      "orders": 101,
+      "quantity": 107,
+      "revenue": 27825.84,
+      "avg_ticket": 260.05
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "Outros",
+      "orders": 199,
+      "quantity": 224,
+      "revenue": 27825.37,
+      "avg_ticket": 124.22
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "agro_industry_and_commerce",
+      "orders": 85,
+      "quantity": 95,
+      "revenue": 27789.48,
+      "avg_ticket": 292.52
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "cool_stuff",
+      "orders": 139,
+      "quantity": 146,
+      "revenue": 27734.0,
+      "avg_ticket": 189.96
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "fashion_bags_accessories",
+      "orders": 248,
+      "quantity": 265,
+      "revenue": 27609.03,
+      "avg_ticket": 104.19
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "bed_bath_table",
+      "orders": 192,
+      "quantity": 235,
+      "revenue": 27516.7,
+      "avg_ticket": 117.09
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "sports_leisure",
+      "orders": 194,
+      "quantity": 224,
+      "revenue": 27416.96,
+      "avg_ticket": 122.4
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "luggage_accessories",
+      "orders": 176,
+      "quantity": 183,
+      "revenue": 27154.74,
+      "avg_ticket": 148.39
+    },
+    {
+      "region": "Sudeste",
+      "state": "ES",
+      "category": "bed_bath_table",
+      "orders": 199,
+      "quantity": 225,
+      "revenue": 27072.68,
+      "avg_ticket": 120.32
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "electronics",
+      "orders": 260,
+      "quantity": 296,
+      "revenue": 26305.67,
+      "avg_ticket": 88.87
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "telephony",
+      "orders": 229,
+      "quantity": 250,
+      "revenue": 25688.79,
+      "avg_ticket": 102.76
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "garden_tools",
+      "orders": 174,
+      "quantity": 209,
+      "revenue": 25667.79,
+      "avg_ticket": 122.81
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "air_conditioning",
+      "orders": 117,
+      "quantity": 139,
+      "revenue": 25447.92,
+      "avg_ticket": 183.08
+    },
+    {
+      "region": "Nordeste",
+      "state": "PE",
+      "category": "sports_leisure",
+      "orders": 135,
+      "quantity": 149,
+      "revenue": 25404.56,
+      "avg_ticket": 170.5
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "cool_stuff",
+      "orders": 86,
+      "quantity": 99,
+      "revenue": 25403.77,
+      "avg_ticket": 256.6
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "baby",
+      "orders": 152,
+      "quantity": 161,
+      "revenue": 25367.79,
+      "avg_ticket": 157.56
+    },
+    {
+      "region": "Norte",
+      "state": "PA",
+      "category": "watches_gifts",
+      "orders": 74,
+      "quantity": 76,
+      "revenue": 24847.3,
+      "avg_ticket": 326.94
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "computers",
+      "orders": 22,
+      "quantity": 23,
+      "revenue": 24512.98,
+      "avg_ticket": 1065.78
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "construction_tools_construction",
+      "orders": 105,
+      "quantity": 122,
+      "revenue": 24287.6,
+      "avg_ticket": 199.08
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "telephony",
+      "orders": 255,
+      "quantity": 292,
+      "revenue": 24146.26,
+      "avg_ticket": 82.69
+    },
+    {
+      "region": "Sudeste",
+      "state": "ES",
+      "category": "sports_leisure",
+      "orders": 157,
+      "quantity": 174,
+      "revenue": 23938.4,
+      "avg_ticket": 137.58
+    },
+    {
+      "region": "Sudeste",
+      "state": "ES",
+      "category": "health_beauty",
+      "orders": 153,
+      "quantity": 165,
+      "revenue": 23851.84,
+      "avg_ticket": 144.56
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "perfumery",
+      "orders": 146,
+      "quantity": 155,
+      "revenue": 23383.3,
+      "avg_ticket": 150.86
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "sports_leisure",
+      "orders": 151,
+      "quantity": 167,
+      "revenue": 23207.26,
+      "avg_ticket": 138.97
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "musical_instruments",
+      "orders": 76,
+      "quantity": 80,
+      "revenue": 22689.19,
+      "avg_ticket": 283.61
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "housewares",
+      "orders": 143,
+      "quantity": 161,
+      "revenue": 22246.52,
+      "avg_ticket": 138.18
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "books_general_interest",
+      "orders": 214,
+      "quantity": 227,
+      "revenue": 22235.1,
+      "avg_ticket": 97.95
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "consoles_games",
+      "orders": 122,
+      "quantity": 133,
+      "revenue": 22183.69,
+      "avg_ticket": 166.79
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "computers",
+      "orders": 19,
+      "quantity": 25,
+      "revenue": 21999.46,
+      "avg_ticket": 879.98
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "computers",
+      "orders": 18,
+      "quantity": 19,
+      "revenue": 21843.24,
+      "avg_ticket": 1149.64
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "construction_tools_lights",
+      "orders": 110,
+      "quantity": 143,
+      "revenue": 21476.99,
+      "avg_ticket": 150.19
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "Outros",
+      "orders": 172,
+      "quantity": 181,
+      "revenue": 21433.31,
+      "avg_ticket": 118.42
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "industry_commerce_and_business",
+      "orders": 115,
+      "quantity": 128,
+      "revenue": 21368.05,
+      "avg_ticket": 166.94
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "furniture_living_room",
+      "orders": 96,
+      "quantity": 117,
+      "revenue": 20956.07,
+      "avg_ticket": 179.11
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "construction_tools_construction",
+      "orders": 99,
+      "quantity": 121,
+      "revenue": 20637.74,
+      "avg_ticket": 170.56
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "bed_bath_table",
+      "orders": 173,
+      "quantity": 209,
+      "revenue": 20460.7,
+      "avg_ticket": 97.9
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "fixed_telephony",
+      "orders": 27,
+      "quantity": 36,
+      "revenue": 20351.74,
+      "avg_ticket": 565.33
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "office_furniture",
+      "orders": 55,
+      "quantity": 92,
+      "revenue": 20197.2,
+      "avg_ticket": 219.53
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "auto",
+      "orders": 104,
+      "quantity": 110,
+      "revenue": 20045.38,
+      "avg_ticket": 182.23
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "baby",
+      "orders": 97,
+      "quantity": 113,
+      "revenue": 19880.41,
+      "avg_ticket": 175.93
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "consoles_games",
+      "orders": 131,
+      "quantity": 142,
+      "revenue": 19737.62,
+      "avg_ticket": 139.0
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "fashion_bags_accessories",
+      "orders": 185,
+      "quantity": 200,
+      "revenue": 19566.78,
+      "avg_ticket": 97.83
+    },
+    {
+      "region": "Nordeste",
+      "state": "PB",
+      "category": "health_beauty",
+      "orders": 77,
+      "quantity": 78,
+      "revenue": 19453.91,
+      "avg_ticket": 249.41
+    },
+    {
+      "region": "Sudeste",
+      "state": "MG",
+      "category": "small_appliances",
+      "orders": 61,
+      "quantity": 66,
+      "revenue": 19327.33,
+      "avg_ticket": 292.84
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "audio",
+      "orders": 139,
+      "quantity": 145,
+      "revenue": 19116.08,
+      "avg_ticket": 131.84
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "office_furniture",
+      "orders": 61,
+      "quantity": 92,
+      "revenue": 18789.38,
+      "avg_ticket": 204.23
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "luggage_accessories",
+      "orders": 117,
+      "quantity": 123,
+      "revenue": 18713.61,
+      "avg_ticket": 152.14
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "housewares",
+      "orders": 101,
+      "quantity": 132,
+      "revenue": 18640.04,
+      "avg_ticket": 141.21
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "food",
+      "orders": 246,
+      "quantity": 285,
+      "revenue": 18467.38,
+      "avg_ticket": 64.8
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "baby",
+      "orders": 95,
+      "quantity": 97,
+      "revenue": 18353.65,
+      "avg_ticket": 189.21
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "perfumery",
+      "orders": 138,
+      "quantity": 153,
+      "revenue": 18277.77,
+      "avg_ticket": 119.46
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "toys",
+      "orders": 115,
+      "quantity": 120,
+      "revenue": 18188.63,
+      "avg_ticket": 151.57
+    },
+    {
+      "region": "Sudeste",
+      "state": "ES",
+      "category": "computers_accessories",
+      "orders": 139,
+      "quantity": 152,
+      "revenue": 18084.18,
+      "avg_ticket": 118.97
+    },
+    {
+      "region": "Sudeste",
+      "state": "RJ",
+      "category": "air_conditioning",
+      "orders": 60,
+      "quantity": 69,
+      "revenue": 18082.58,
+      "avg_ticket": 262.07
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "garden_tools",
+      "orders": 76,
+      "quantity": 118,
+      "revenue": 18044.35,
+      "avg_ticket": 152.92
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "MT",
+      "category": "health_beauty",
+      "orders": 84,
+      "quantity": 90,
+      "revenue": 17821.67,
+      "avg_ticket": 198.02
+    },
+    {
+      "region": "Nordeste",
+      "state": "BA",
+      "category": "toys",
+      "orders": 116,
+      "quantity": 117,
+      "revenue": 17747.78,
+      "avg_ticket": 151.69
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "small_appliances_home_oven_and_coffee",
+      "orders": 34,
+      "quantity": 35,
+      "revenue": 17559.07,
+      "avg_ticket": 501.69
+    },
+    {
+      "region": "Sul",
+      "state": "PR",
+      "category": "telephony",
+      "orders": 226,
+      "quantity": 250,
+      "revenue": 17264.41,
+      "avg_ticket": 69.06
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "fixed_telephony",
+      "orders": 97,
+      "quantity": 117,
+      "revenue": 17083.71,
+      "avg_ticket": 146.01
+    },
+    {
+      "region": "Nordeste",
+      "state": "PE",
+      "category": "cool_stuff",
+      "orders": 73,
+      "quantity": 79,
+      "revenue": 17059.16,
+      "avg_ticket": 215.94
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "computers_accessories",
+      "orders": 111,
+      "quantity": 124,
+      "revenue": 16776.95,
+      "avg_ticket": 135.3
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "small_appliances",
+      "orders": 39,
+      "quantity": 45,
+      "revenue": 16529.69,
+      "avg_ticket": 367.33
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "art",
+      "orders": 94,
+      "quantity": 99,
+      "revenue": 16480.32,
+      "avg_ticket": 166.47
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "MT",
+      "category": "watches_gifts",
+      "orders": 59,
+      "quantity": 61,
+      "revenue": 16398.48,
+      "avg_ticket": 268.83
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "housewares",
+      "orders": 123,
+      "quantity": 155,
+      "revenue": 16364.78,
+      "avg_ticket": 105.58
+    },
+    {
+      "region": "Sudeste",
+      "state": "ES",
+      "category": "furniture_decor",
+      "orders": 114,
+      "quantity": 145,
+      "revenue": 16320.37,
+      "avg_ticket": 112.55
+    },
+    {
+      "region": "Nordeste",
+      "state": "RN",
+      "category": "health_beauty",
+      "orders": 57,
+      "quantity": 58,
+      "revenue": 16218.51,
+      "avg_ticket": 279.63
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "perfumery",
+      "orders": 108,
+      "quantity": 118,
+      "revenue": 15953.1,
+      "avg_ticket": 135.2
+    },
+    {
+      "region": "Nordeste",
+      "state": "PE",
+      "category": "computers_accessories",
+      "orders": 100,
+      "quantity": 106,
+      "revenue": 15923.86,
+      "avg_ticket": 150.23
+    },
+    {
+      "region": "Norte",
+      "state": "PA",
+      "category": "sports_leisure",
+      "orders": 76,
+      "quantity": 85,
+      "revenue": 15811.61,
+      "avg_ticket": 186.02
+    },
+    {
+      "region": "Sul",
+      "state": "RS",
+      "category": "stationery",
+      "orders": 137,
+      "quantity": 148,
+      "revenue": 15616.92,
+      "avg_ticket": 105.52
+    },
+    {
+      "region": "Nordeste",
+      "state": "MA",
+      "category": "health_beauty",
+      "orders": 83,
+      "quantity": 89,
+      "revenue": 15578.6,
+      "avg_ticket": 175.04
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "GO",
+      "category": "furniture_decor",
+      "orders": 104,
+      "quantity": 128,
+      "revenue": 15536.95,
+      "avg_ticket": 121.38
+    },
+    {
+      "region": "Centro-Oeste",
+      "state": "DF",
+      "category": "furniture_decor",
+      "orders": 109,
+      "quantity": 152,
+      "revenue": 15378.69,
+      "avg_ticket": 101.18
+    },
+    {
+      "region": "Nordeste",
+      "state": "CE",
+      "category": "computers_accessories",
+      "orders": 85,
+      "quantity": 93,
+      "revenue": 15186.65,
+      "avg_ticket": 163.3
+    },
+    {
+      "region": "Sudeste",
+      "state": "SP",
+      "category": "construction_tools_safety",
+      "orders": 56,
+      "quantity": 66,
+      "revenue": 15173.66,
+      "avg_ticket": 229.9
+    },
+    {
+      "region": "Nordeste",
+      "state": "PE",
+      "category": "auto",
+      "orders": 82,
+      "quantity": 86,
+      "revenue": 15168.75,
+      "avg_ticket": 176.38
+    },
+    {
+      "region": "Sul",
+      "state": "SC",
+      "category": "telephony",
+      "orders": 165,
+      "quantity": 175,
+      "revenue": 15058.45,
+      "avg_ticket": 86.05
+    },
+    {
+      "region": "Nordeste",
+      "state": "MA",
+      "category": "computers_accessories",
+      "orders": 65,
+      "quantity": 73,
+      "revenue": 15053.19,
+      "avg_ticket": 206.21
+    }
+  ],
+  "products": [
+    {
+      "category": "bed_bath_table",
+      "product_id": "99a4788cb24856965c36a24e339b6058",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 231,
+      "revenue": 23536.15,
+      "avg_ticket": 101.89
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "bb50f2e236e5eea0100680137654686c",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 68,
+      "revenue": 23021.93,
+      "avg_ticket": 338.56
+    },
+    {
+      "category": "furniture_decor",
+      "product_id": "aca2eb7d00ea1a7b8ebd4e68314663af",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 265,
+      "revenue": 22311.12,
+      "avg_ticket": 84.19
+    },
+    {
+      "category": "computers_accessories",
+      "product_id": "d1c427060a0f73f6b889a5c7c61f2ac4",
+      "region": "Sudeste",
+      "state": "RJ",
+      "quantity": 102,
+      "revenue": 19060.81,
+      "avg_ticket": 186.87
+    },
+    {
+      "category": "cool_stuff",
+      "product_id": "5f504b3a1c75b73d6151be81eb05bdc9",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 25,
+      "revenue": 15999.2,
+      "avg_ticket": 639.97
+    },
+    {
+      "category": "computers",
+      "product_id": "d6160fb7873f184099d9bc95e30376af",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 11,
+      "revenue": 15996.67,
+      "avg_ticket": 1454.24
+    },
+    {
+      "category": "auto",
+      "product_id": "fd0065af7f09af4b82a0ca8f3eed1852",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 7,
+      "revenue": 14227.2,
+      "avg_ticket": 2032.46
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "e0d64dcfaa3b6db5c54ca298ae101d05",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 82,
+      "revenue": 14197.55,
+      "avg_ticket": 173.14
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "53b36df67ebb7c41585e8d54d6772e08",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 111,
+      "revenue": 14132.93,
+      "avg_ticket": 127.32
+    },
+    {
+      "category": "fixed_telephony",
+      "product_id": "5769ef0a239114ac3a854af00df129e4",
+      "region": "Sudeste",
+      "state": "RJ",
+      "quantity": 8,
+      "revenue": 13664.08,
+      "avg_ticket": 1708.01
+    },
+    {
+      "category": "computers_accessories",
+      "product_id": "3dd2a17168ec895c781a9191c1e95ad7",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 75,
+      "revenue": 13444.04,
+      "avg_ticket": 179.25
+    },
+    {
+      "category": "computers_accessories",
+      "product_id": "d1c427060a0f73f6b889a5c7c61f2ac4",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 82,
+      "revenue": 12967.24,
+      "avg_ticket": 158.14
+    },
+    {
+      "category": "home_appliances_2",
+      "product_id": "87feb07adc221a4c6cdf051ea1afd0ff",
+      "region": "Sudeste",
+      "state": "RJ",
+      "quantity": 6,
+      "revenue": 12924.89,
+      "avg_ticket": 2154.15
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "d285360f29ac7fd97640bf0baef03de0",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 47,
+      "revenue": 12451.64,
+      "avg_ticket": 264.93
+    },
+    {
+      "category": "garden_tools",
+      "product_id": "422879e10f46682990de24d770e7f83d",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 181,
+      "revenue": 12329.07,
+      "avg_ticket": 68.12
+    },
+    {
+      "category": "musical_instruments",
+      "product_id": "16c4e87b98a9370a9cbc3a4658a3f45b",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 6,
+      "revenue": 12061.12,
+      "avg_ticket": 2010.19
+    },
+    {
+      "category": "bed_bath_table",
+      "product_id": "f1c7f353075ce59d8a6f3cf58f419c9c",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 57,
+      "revenue": 12001.71,
+      "avg_ticket": 210.56
+    },
+    {
+      "category": "computers",
+      "product_id": "588531f8ec37e7d5ff5b7b22ea0488f8",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 8,
+      "revenue": 11812.08,
+      "avg_ticket": 1476.51
+    },
+    {
+      "category": "baby",
+      "product_id": "25c38557cf793876c5abdd5931f922db",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 11,
+      "revenue": 11432.63,
+      "avg_ticket": 1039.33
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "f819f0c84a64f02d3a5606ca95edd272",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 16,
+      "revenue": 10466.41,
+      "avg_ticket": 654.15
+    },
+    {
+      "category": "computers",
+      "product_id": "bc4cd4da98dd128c39bf0b8c2674032f",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 8,
+      "revenue": 10457.68,
+      "avg_ticket": 1307.21
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "7a10781637204d8d10485c71a6108a2e",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 46,
+      "revenue": 10412.11,
+      "avg_ticket": 226.35
+    },
+    {
+      "category": "computers_accessories",
+      "product_id": "3dd2a17168ec895c781a9191c1e95ad7",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 58,
+      "revenue": 10303.37,
+      "avg_ticket": 177.64
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "2b4609f8948be18874494203496bc318",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 97,
+      "revenue": 9351.25,
+      "avg_ticket": 96.4
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "6cdd53843498f92890544667809f1595",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 25,
+      "revenue": 9239.38,
+      "avg_ticket": 369.58
+    },
+    {
+      "category": "garden_tools",
+      "product_id": "368c6c730842d78016ad823897a372db",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 135,
+      "revenue": 9203.91,
+      "avg_ticket": 68.18
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "53b36df67ebb7c41585e8d54d6772e08",
+      "region": "Sudeste",
+      "state": "RJ",
+      "quantity": 75,
+      "revenue": 9084.03,
+      "avg_ticket": 121.12
+    },
+    {
+      "category": "garden_tools",
+      "product_id": "389d119b48cf3043d311335e499d9c6b",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 133,
+      "revenue": 9031.56,
+      "avg_ticket": 67.91
+    },
+    {
+      "category": "computers_accessories",
+      "product_id": "d1c427060a0f73f6b889a5c7c61f2ac4",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 49,
+      "revenue": 8822.72,
+      "avg_ticket": 180.06
+    },
+    {
+      "category": "garden_tools",
+      "product_id": "52c80cedd4e90108bf4fa6a206ef6b03",
+      "region": "Sudeste",
+      "state": "RJ",
+      "quantity": 39,
+      "revenue": 8628.61,
+      "avg_ticket": 221.25
+    },
+    {
+      "category": "auto",
+      "product_id": "f4f67ccaece962d013a4e1d7dc3a61f7",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 33,
+      "revenue": 8417.22,
+      "avg_ticket": 255.07
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "6f3b5b605d91b7439c5e3f5a8dffeea7",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 48,
+      "revenue": 8349.36,
+      "avg_ticket": 173.95
+    },
+    {
+      "category": "garden_tools",
+      "product_id": "53759a2ecddad2bb87a079a1f1519f73",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 121,
+      "revenue": 8219.73,
+      "avg_ticket": 67.93
+    },
+    {
+      "category": "construction_tools_construction",
+      "product_id": "8a12c0e223d9dbd49ccfcd2ad25d1b30",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 4,
+      "revenue": 8205.5,
+      "avg_ticket": 2051.38
+    },
+    {
+      "category": "auto",
+      "product_id": "4fcb3d9a5f4871e8362dfedbdb02b064",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 50,
+      "revenue": 8036.03,
+      "avg_ticket": 160.72
+    },
+    {
+      "category": "sports_leisure",
+      "product_id": "dd113cb02b2af9c8e5787e8f1f0722f6",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 2,
+      "revenue": 7990.31,
+      "avg_ticket": 3995.16
+    },
+    {
+      "category": "luggage_accessories",
+      "product_id": "af51d485dc5255ba2e18b21b550156e6",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 25,
+      "revenue": 7801.36,
+      "avg_ticket": 312.05
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "6cdd53843498f92890544667809f1595",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 21,
+      "revenue": 7732.19,
+      "avg_ticket": 368.2
+    },
+    {
+      "category": "small_appliances_home_oven_and_coffee",
+      "product_id": "f49e985b4cb2d0543890d6dd00077663",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 9,
+      "revenue": 7462.06,
+      "avg_ticket": 829.12
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "bb50f2e236e5eea0100680137654686c",
+      "region": "Nordeste",
+      "state": "CE",
+      "quantity": 21,
+      "revenue": 7457.28,
+      "avg_ticket": 355.11
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "19c91ef95d509ea33eda93495c4d3481",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 47,
+      "revenue": 7416.71,
+      "avg_ticket": 157.8
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "a62e25e09e05e6faf31d90c6ec1aa3d1",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 61,
+      "revenue": 7329.2,
+      "avg_ticket": 120.15
+    },
+    {
+      "category": "bed_bath_table",
+      "product_id": "99a4788cb24856965c36a24e339b6058",
+      "region": "Sudeste",
+      "state": "RJ",
+      "quantity": 69,
+      "revenue": 7315.4,
+      "avg_ticket": 106.02
+    },
+    {
+      "category": "fixed_telephony",
+      "product_id": "19936fa4f614ee0590d3b77ac83fd648",
+      "region": "Sudeste",
+      "state": "ES",
+      "quantity": 4,
+      "revenue": 7274.88,
+      "avg_ticket": 1818.72
+    },
+    {
+      "category": "garden_tools",
+      "product_id": "52c80cedd4e90108bf4fa6a206ef6b03",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 36,
+      "revenue": 7254.7,
+      "avg_ticket": 201.52
+    },
+    {
+      "category": "computers_accessories",
+      "product_id": "d5991653e037ccb7af6ed7d94246b249",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 42,
+      "revenue": 7232.86,
+      "avg_ticket": 172.21
+    },
+    {
+      "category": "home_confort",
+      "product_id": "35afc973633aaeb6b877ff57b2793310",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 72,
+      "revenue": 7216.27,
+      "avg_ticket": 100.23
+    },
+    {
+      "category": "health_beauty",
+      "product_id": "bb50f2e236e5eea0100680137654686c",
+      "region": "Sudeste",
+      "state": "MG",
+      "quantity": 21,
+      "revenue": 7209.52,
+      "avg_ticket": 343.31
+    },
+    {
+      "category": "watches_gifts",
+      "product_id": "1a080577618e7fe4d9ddd8fb2b47a964",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 12,
+      "revenue": 7207.86,
+      "avg_ticket": 600.66
+    },
+    {
+      "category": "housewares",
+      "product_id": "42a2c92a0979a949ca4ea89ec5c7b934",
+      "region": "Sudeste",
+      "state": "SP",
+      "quantity": 97,
+      "revenue": 7169.75,
+      "avg_ticket": 73.91
+    }
+  ]
+}
